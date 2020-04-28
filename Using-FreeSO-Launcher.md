@@ -10,7 +10,7 @@ Welcome to the guide dedicated to getting FreeSO Launcher up and running and how
 ## Minimum Requirements
 Before you can run FreeSO Launcher, you must make sure you meet these minimum requirements:
 * Operating Systems: Windows 7 and up or Mac OS X 10.10 (Yosemite) and up.
-* An active internet connection
+* An active internet connection.
 * Ability to reach Archive.org (to test, open this URL: [www.archive.org](http://www.archive.org))
 * At least 2GB of free disk space.
 
