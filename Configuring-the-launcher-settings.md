@@ -1,0 +1,22 @@
+The launcher contains a few settings to customize FreeSO and the launcher itself. These differ between platforms as some platforms support more features than others.
+
+## Windows
+* Launcher-related settings
+  * Launch FreeSO on Startup: When enabled, the launcher will run FreeSO on startup and then stay put in the icon tray. (Default: Disabled)
+  * Launcher Theme: Choose a style for your launcher. (Default: Open Beta)
+  * Closing Behavior: Choose whether to keep the launcher in the icon tray or completely exit when closing. (Default: Stay in icon tray).
+
+* Game-related settings
+  * Graphics Mode: Graphics APIs the game will use. (Default: OpenGL)
+  * 3D Mode: Enable or disable the game's 3D mode. Disabled means the game will be in 2D. (Default: Disabled)
+  * In-game language: Experimental settings to change the in-game UI language.
+
+## Mac OS X
+* Launcher-related settings
+  * Launch FreeSO on Startup: When enabled, the launcher will run FreeSO on startup. (Default: Disabled)
+  * Launcher Theme: Choose a style for your launcher. (Default: Open Beta)
+  * Closing Behavior: Choose whether to keep the launcher in the menu bar or completely exit when closing. (Default: Stay in icon tray).
+
+* Game-related settings
+  * Graphics Mode: Graphics APIs the game will use. On Mac, only OpenGL is available. (Default: OpenGL)
+  * 3D Mode: Enable or disable the game's 3D mode. Disabled means the game will be in 2D. (Default: Disabled)
