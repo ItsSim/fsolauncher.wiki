@@ -1,6 +1,6 @@
 The launcher contains a few settings to customize FreeSO and the launcher itself. These differ between platforms as some platforms support more features than others.
 
-## Windows
+## Microsoft Windows
 * Launcher-related settings
   * Launch FreeSO on Startup: When enabled, the launcher will run FreeSO on startup and then stay put in the icon tray. (Default: Disabled)
   * Launcher Theme: Choose a style for your launcher. (Default: Open Beta)
