@@ -2,7 +2,7 @@ Welcome to the guide dedicated to getting FreeSO Launcher up and running and how
 
 ## Overview
 1. [Installing the launcher](#)
-2. [Configuring the launchers settings](#)
+2. [Configuring the launcher settings](#)
 3. [Using the launcher to install FreeSO/Simitone](#)
 4. [Uninstalling the launcher and/or installed software](#)
 
