@@ -20,7 +20,7 @@ Once the launcher has been started, you'll be greeted with green tooltips explai
 
 ### Simitone Installation
 To install Simitone, head to the Simitone tab in the launcher. 
-**You need The Sims Complete Collection installed for Simitone to be able to work. If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.**
+**You need The Sims Complete Collection installed on your computer for Simitone to work. If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.**
 1. Click on the "Download & Install" button in the top center of the page. 
 2. When installed, the button will now show "Launch Simitone" instead of "Download & Install". Click the button to launch the game.
 
