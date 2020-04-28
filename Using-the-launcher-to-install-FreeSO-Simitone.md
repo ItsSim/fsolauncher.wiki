@@ -43,7 +43,7 @@ Once the launcher has been started, you'll be greeted with green tooltips explai
 Simitone is not available for Mac at this time.
 
 ## Installing components separately
-The launcher allows you to install/reinstall components separately instead of clicking the _Complete Install_ button. This is useful if you need to reinstall a single component or if you already have a component installed. This is supported on both platforms (Windows and Mac).
+The launcher allows you to install/reinstall components separately instead of clicking the "Complete Install" button. This is useful if you need to reinstall a single component or if you already have a component installed. This is supported on both platforms (Windows and Mac).
 > To install components separately, click on their image in the Installer tab.
 
 ## (Windows) Reusing a previous FreeSO/The Sims Online installation
@@ -53,7 +53,7 @@ For example, if you already have FreeSO installed in C:/Program Files/FreeSO, th
 
 The folder needs to be named FreeSO or The Sims Online in order for the launcher to pick up previous installations.
 
-Please note that a Complete Installation overrides any installations that may already be present on your computer. To use a previous installation, you should use the solo installers from the installer tab.
+Please note that a "Complete Installation" overrides any installations that may already be present on your computer. To use a previous installation, you should use the solo installers from the installer tab.
 
 ## (Windows) Reusing a previous Simitone installation
 The folder needs to be named "Simitone for Windows" in order for the launcher to pick it up.
