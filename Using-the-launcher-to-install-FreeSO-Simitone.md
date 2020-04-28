@@ -1,6 +1,6 @@
 Guide dedicated to getting FreeSO or Simitone up and running. Simitone is not available for Mac at this time.
 
-## Windows
+## Microsoft Windows
 ### FreeSO Installation
 #### Components
 * OpenAL
@@ -20,7 +20,7 @@ Once the launcher has been started, you'll be greeted with green tooltips explai
 
 ### Simitone Installation
 To install Simitone, head to the Simitone tab in the launcher. 
-**You need The Sims Complete Collection installed on your computer for Simitone to work. If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.**
+> You need The Sims Complete Collection installed on your computer for Simitone to work. If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.
 1. Click on the "Download & Install" button in the top center of the page. 
 2. When installed, the button will now show "Launch Simitone" instead of "Download & Install". Click the button to launch the game.
 
@@ -44,4 +44,4 @@ Simitone is not available for Mac at this time.
 
 ## Installing components separately
 The launcher allows you to install/reinstall components separately instead of clicking the _Complete Install_ button. This is useful if you need to reinstall a single component or if you already have a component installed. This is supported on both platforms (Windows and Mac).
-To install components separately, click on their image in the Installer tab.
+> To install components separately, click on their image in the Installer tab.
