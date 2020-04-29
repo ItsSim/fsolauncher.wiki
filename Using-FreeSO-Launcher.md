@@ -5,7 +5,7 @@ Welcome to the guide dedicated to getting FreeSO Launcher up and running and how
 2. [Configuring the launcher settings](#)
 3. [Using the launcher to install FreeSO/Simitone](#)
 4. [Uninstalling the launcher and/or installed software](#)
-5. [Possible Issues](#)
+5. [FAQ](#)
 
 ## Minimum Requirements
 Before you can run FreeSO Launcher, you must make sure you meet these minimum requirements:
