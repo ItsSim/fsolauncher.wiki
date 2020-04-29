@@ -40,13 +40,18 @@ Once the launcher has been started, you'll be greeted with green tooltips explai
 3. A confirmation desktop notification should appear when finished indicating that FreeSO has been installed and is ready to be launched. Click the "Play" button!
 
 ### Simitone Installation
-Simitone is not available for Mac at this time.
+To install Simitone, head to the Simitone tab in the launcher. 
+> You need a copy of The Sims Complete Collection in **~/Documents/The Sims**. If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.
+1. Click on the "Download & Install" button in the top center of the page. 
+2. When installed, the button will now show "Launch Simitone" instead of "Download & Install". Click the button to launch the game.
 
 ## Installing components separately
 The launcher allows you to install/reinstall components separately instead of clicking the "Complete Install" button. This is useful if you need to reinstall a single component or if you already have a component installed. This is supported on both platforms (Windows and Mac).
 > To install components separately, click on their image in the Installer tab.
 
-## (Windows) Reusing a previous FreeSO/The Sims Online installation
+***
+
+### (Windows) Reusing a previous FreeSO/The Sims Online installation
 If you have already installed FreeSO or The Sims Online before, you can reuse your installation by installing it in the same directory. If the game files are already present, the launcher will not perform a reinstallation. It will set your previous installation as the primary one.
 
 For example, if you already have FreeSO installed in C:/Program Files/FreeSO, then install FreeSO from the launcher choosing the Program Files directory. For The Sims Online, this would be C:/Program Files/The Sims Online.
@@ -55,10 +60,10 @@ The folder needs to be named FreeSO or The Sims Online in order for the launcher
 
 Please note that a "Complete Installation" overrides any installations that may already be present on your computer. To use a previous installation, you should use the solo installers from the installer tab.
 
-## (Windows) Reusing a previous Simitone installation
+### (Windows) Reusing a previous Simitone installation
 The folder needs to be named "Simitone for Windows" in order for the launcher to pick it up.
 
-## (Windows) Linking a FreeSO folder to the launcher using AutoDetection
+### (Windows) Linking a FreeSO folder to the launcher using AutoDetection
 The launcher (since 1.7.0) detects a running FreeSO instance and checks if the path is set as the installation directory. If it isn't set as the installation directory, an alert will appear in the Installer tab of the launcher giving you the option to reset it:
 
 ![FreeSO AutoDetection](https://i.imgur.com/1dRTgoi.png)
