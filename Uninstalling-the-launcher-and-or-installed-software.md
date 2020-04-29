@@ -37,6 +37,10 @@ To uninstall FreeSO, you will need to:
 To uninstall The Sims Online, you will need to:
 * Delete the The Sims Online folder (~/Documents/The Sims Online)
 
+### Uninstalling Simitone
+To uninstall Simitone, you will need to:
+* Delete the Simitone folder (~/Documents/Simitone for Windows)
+
 ### Uninstalling SDL
 To uninstall SDL2, you must delete the /Library/Frameworks/SDL2.framework directory.
 
