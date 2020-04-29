@@ -13,6 +13,11 @@ To uninstall The Sims Online, you will need to do two things:
 * Delete the The Sims Online folder (Default: C:\Program Files\The Sims Online)
 * Run the REG file to unlink the installation directory (double-click on it). C:\Program Files (x86)\FreeSO Launcher\UNINSTALL_TSO.REG
 
+### Uninstalling Simitone
+To uninstall Simitone, you will need to do two things:
+* Delete the Simitone folder (Default: C:\Program Files\Simitone for Windows)
+* Run the REG file to unlink the installation directory (double-click on it). C:\Program Files (x86)\FreeSO Launcher\UNINSTALL_SIMITONE.REG
+
 ### Uninstalling OpenAL
 OpenAL can be uninstalled from the Windows Settings app.
 
