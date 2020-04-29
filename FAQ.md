@@ -1,0 +1,12 @@
+## Microsoft Windows
+* **I can't run the game because the launcher does not detect the components as installed. (No green check marks in the Installer tab)**<br />
+This seems to happen to very few people (2 known cases), but it indicates a problem when trying to access your Windows Registry most likely due to some permissions rule or sandboxing. Please make sure you have whitelisted FreeSO Launcher in your antivirus or disabled it if it is persistent.<br/><br/>
+If this happens to you, I would like to debug it with you. Please [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
+
+## Mac OS X
+* **The Mono install takes a long time. It might have gotten stuck?**<br/>
+Mono will take a few minutes to install depending on your computer. It is normal and should be left to finish.
+* **I click Play on the launcher but FreeSO does not pop up.**<br/>
+This has been fixed in [issue #8](https://github.com/ItsSim/fsolauncher/issues/8) so it shouldn't happen with new installs, but if this is happening to you, make sure you try redownloading the launcher from https://beta.freeso.org. If it keeps happening, try reinstalling the FreeSO MacExtras from the Installer tab.
+* **I have to force-close FreeSO when I close the game from the traffic light controls.**<br/>
+This is a known issue and shouldn't bring any problems. Just force-close the game. A way to avoid this is to exit from the game itself instead of the traffic light controls.
