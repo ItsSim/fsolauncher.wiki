@@ -48,7 +48,7 @@ To install Simitone, head to the Simitone tab in the launcher.
 ## Tips
 
 #### Installing components separately
-The launcher allows you to install/reinstall components separately instead of clicking the "Complete Install" button. This is useful if you need to reinstall a single component or if you already have a component installed. This is supported on both platforms (Windows and Mac).
+The launcher allows you to install/reinstall components separately instead of clicking the "Complete Install" button. This is useful if you need to reinstall a single component or if you already have a component installed.
 > To install components separately, click on their image in the Installer tab.
 
 #### Reusing a previous FreeSO/The Sims Online installation
