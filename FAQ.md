@@ -3,6 +3,9 @@
 This seems to happen to very few people (2 known cases), but it indicates a problem when trying to access your Windows Registry most likely due to some permissions rule or sandboxing. Please make sure you have whitelisted FreeSO Launcher in your antivirus or disabled it if it is persistent.<br/><br/>
 If this happens to you, I would like to debug it with you. Please [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
 
+* **The launcher update downloads but it keeps asking me to update**<br />
+This means the launcher cannot run the installer it just downloaded. To update, re-download the launcher from https://beta.freeso.org and reinstall it. Make sure to have no running instances of the launcher in order to reinstall.
+
 ## Mac OS X
 * **The Mono install takes a long time. It might have gotten stuck?**<br/>
 Mono will take a few minutes to install depending on your computer. It is normal and should be left to finish.
