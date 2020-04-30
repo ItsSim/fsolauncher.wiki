@@ -7,7 +7,7 @@ If this happens to you, I would like to debug it with you. Please [submit a GitH
 This means the launcher cannot run the installer it just downloaded. To update, re-download the launcher from https://beta.freeso.org and reinstall it. Make sure to have no running instances of the launcher in order to reinstall.
 
 * **End of central directory signature not found when installing a component**<br />
-This means your download was cut short and corrupted as a result. Make sure you do not have any software that may be blocking downloads (some antiviruses and firewalls do this). If it's due to our servers, it should resolve itself by you trying to download the component a second or third time.
+This means your download was cut short and corrupted as a result. Make sure you do not have any software that may be blocking downloads (some antiviruses and firewalls do this). If it's due to our servers, it should resolve itself if you try to download the component for a second or third time.
 
 ## Mac OS X
 * **The Mono install takes a long time. It might have gotten stuck?**<br/>
