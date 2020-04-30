@@ -8,7 +8,7 @@ This means the launcher cannot run the installer it just downloaded. To update, 
 
 * **End of central directory signature not found when installing a component**<br />
 This means your download was cut short and corrupted as a result. Make sure you do not have any software that may be blocking downloads (some antiviruses and firewalls do this). If it's due to our servers, it should resolve itself if you try to download the component for a second or third time.<br /><br />
-In some cases, people don't have access to the launcher's resource central. You can test this out by opening https://beta.freeso.org/LauncherResourceCentral in your browser. If it loads and shows a list, then you're OK. If not, your network is blocking access to it.
+In some cases, people don't have access to the launcher's resource central. You can test this out by opening https://beta.freeso.org/LauncherResourceCentral in your browser. If it loads and shows a list, then you're OK. If you can't connect to it, then your network is blocking it.
 
 ## Mac OS X
 * **The Mono install takes a long time. It might have gotten stuck?**<br/>
