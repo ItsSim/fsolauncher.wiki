@@ -1,6 +1,6 @@
 Guide on how to get the launcher installed on your operating system.
 
-## Windows
+## Microsoft Windows
 1. Download the launcher installer from https://beta.freeso.org/FreeSO%20Launcher%20Setup.exe
 2. Run the installer. A SmartScreen window may appear, click on _More Info_ and then _Run Anyway_.
 3. Follow the installation steps and once finished, the launcher should appear.
