@@ -51,6 +51,9 @@ To install Simitone, head to the Simitone tab in the launcher.
 The launcher allows you to install/reinstall components separately instead of clicking the "Complete Install" button. This is useful if you need to reinstall a single component or if you already have a component installed.
 > To install components separately, click on their image in the Installer tab.
 
+#### Keeping the Remesh Package updated
+The Remesh Package available in the launcher is updated periodically. To keep up with the latest and greatest 3D models for your game, you should re-download the package every time it displays as updated.
+
 #### Reusing a previous FreeSO/The Sims Online installation on Microsoft Windows
 If you have already installed FreeSO or The Sims Online before, you can reuse your installation by installing it in the same directory. If the game files are already present, the launcher will not perform a reinstallation. It will set your previous installation as the primary one.
 
