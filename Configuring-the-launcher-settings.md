@@ -11,6 +11,9 @@ The launcher contains a few settings to customize FreeSO and the launcher itself
   * 3D Mode: Enable or disable the game's 3D mode. Disabled means the game will be in 2D. (Default: Disabled)
   * In-game language: Experimental settings to change the in-game UI language.
 
+* Simitone settings
+  * Anti-Aliasing: Enables AA in Simitone.
+
 ## Mac OS X
 * Launcher-related settings
   * Launch FreeSO on Startup: When enabled, the launcher will run FreeSO on startup. (Default: Disabled)
@@ -20,3 +23,6 @@ The launcher contains a few settings to customize FreeSO and the launcher itself
 * Game-related settings
   * Graphics Mode: Graphics APIs the game will use. On Mac, only OpenGL is available. (Default: OpenGL)
   * 3D Mode: Enable or disable the game's 3D mode. Disabled means the game will be in 2D. (Default: Disabled)
+
+* Simitone settings
+  * Anti-Aliasing: Enables AA in Simitone.
