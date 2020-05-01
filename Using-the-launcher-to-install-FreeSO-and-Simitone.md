@@ -67,3 +67,13 @@ The folder needs to be named "Simitone for Windows" in order for the launcher to
 The launcher (since 1.7.0) detects a running FreeSO instance and checks if the path is set as the installation directory. If it isn't set as the installation directory, an alert will appear in the Installer tab of the launcher giving you the option to reset it:
 
 ![FreeSO AutoDetection](https://i.imgur.com/1dRTgoi.png)
+
+#### Keeping Simitone updated
+The launcher keeps track of the Simitone version installed, and checks for new releases on the official Simitone GitHub repository (https://github.com/riperiperi/Simitone). Whenever there's a new Simitone release, an update button will appear on the launcher's Simitone screen.
+
+#### Running Simitone without The Sims registry entries
+Although the launcher does check for The Sims Complete Collection registry entries and displays a big red error message when not found, the launcher will still let you launch Simitone once downloaded and installed.
+Simitone will pick up your The Sims Complete Collection files when placed in one of these locations (ordered by priority):
+##### Microsoft Windows
+1. A folder named "The Sims" adjacent to the Simitone installation folder. For example, if you installed Simitone in C:\Program Files\Simitone, you'd need to place your The Sims Complete Collection files in C:\Program Files\The Sims.
+2. The default The Sims installation folder: C:\Program Files (x86)\Maxis\The Sims
