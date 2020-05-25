@@ -1,7 +1,8 @@
 ## Microsoft Windows
 * **I can't run the game because the launcher does not detect the components as installed. (No green check marks in the Installer tab)**<br />
 This seems to happen to very few people, but it indicates a problem when trying to access your Windows Registry most likely due to some permissions rule or sandboxing. **Please make sure you have whitelisted FreeSO Launcher in your antivirus or disabled it if it is persistent**. After installing everything you should be able to turn your antivirus back on.<br/><br/>
-If this happens to you, I would like to debug it with you. Please [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
+Alternatively, you could just run FreeSO.exe from the FreeSO installation folder (by default C:/Program Files/FreeSO/FreeSO.exe). **Right click it and Run as Administrator**.
+<br/><br/>If this happens to you, I would like to debug it with you. Please [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
 
 * **The launcher update downloads but it keeps asking me to update**<br />
 This means the launcher cannot run the installer it just downloaded. To update, re-download the launcher from https://beta.freeso.org and reinstall it. Make sure to have no running instances of the launcher in order to reinstall.
