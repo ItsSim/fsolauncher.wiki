@@ -18,7 +18,7 @@ The launcher contains a few settings to customize FreeSO and the launcher itself
 * Launcher-related settings
   * Launch FreeSO on Startup: When enabled, the launcher will run FreeSO on startup. (Default: Disabled)
   * Launcher Theme: Choose a style for your launcher. (Default: Open Beta)
-  * Closing Behavior: Choose whether to keep the launcher in the menu bar or completely exit when closing. (Default: Stay in icon tray).
+  * Closing Behavior: Choose whether to keep the launcher in the menu bar or completely exit when closing. (Default: Exit launcher).
 
 * Game-related settings
   * Graphics Mode: Graphics APIs the game will use. On Mac, only OpenGL is available. (Default: OpenGL)
