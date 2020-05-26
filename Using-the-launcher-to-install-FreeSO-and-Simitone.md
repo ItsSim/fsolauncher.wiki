@@ -72,7 +72,8 @@ The launcher (since 1.7.0) detects a running FreeSO instance and checks if the p
 ![FreeSO AutoDetection](https://i.imgur.com/1dRTgoi.png)
 
 #### Keeping Simitone updated
-The launcher keeps track of the Simitone version installed and checks for new releases on the official Simitone GitHub repository (https://github.com/riperiperi/Simitone). Whenever there's a new Simitone release, an update button will appear on the launcher's Simitone screen.
+The launcher keeps track of the Simitone version installed and checks for new releases on the official Simitone GitHub repository (https://github.com/riperiperi/Simitone). Whenever there's a new Simitone release, an update button will appear on the launcher's Simitone screen.<br /><br />
+![Simitone update button](https://i.imgur.com/rWigwqf.png)
 
 #### Running Simitone without The Sims registry entries on Microsoft Windows
 Although the launcher does check for The Sims Complete Collection registry entries and displays a big red error message when not found, the launcher will still let you launch Simitone once downloaded and installed.
