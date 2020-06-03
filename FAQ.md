@@ -7,7 +7,7 @@ Alternatively, you could just run FreeSO.exe from the FreeSO installation folder
 * **The launcher update downloads but it keeps asking me to update**<br /><br />
 This means the launcher cannot run the installer it just downloaded. To update, re-download the launcher from https://beta.freeso.org and reinstall it. Make sure to have no running instances of the launcher in order to reinstall.
 
-* **End of central directory signature not found when installing a component**<br /><br />
+* **"End of central directory signature not found" when installing a component**<br /><br />
 This means your download was cut short and corrupted as a result. Make sure you do not have any software that may be blocking downloads (some antiviruses and firewalls do this). If it's due to our servers, it should resolve itself if you try to download the component for a second or third time.<br /><br />
 In some cases, people don't have access to the launcher's resource central. You can test this out by opening https://beta.freeso.org/LauncherResourceCentral in your browser. If it loads and shows a list, then you're OK. If you can't connect to it, then your network is blocking it.
 
