@@ -1,5 +1,5 @@
 ## Microsoft Windows
-* **I can't run the game because the launcher does not detect the components as installed. (No green check marks in the Installer tab)**<br /><br />
+* **I can't run the game because the launcher does not detect the components as installed (No green check marks in the Installer tab)**<br /><br />
 This seems to happen to very few people, but it indicates a problem when trying to access your Windows Registry most likely due to some permissions rule or sandboxing. **Please make sure you have whitelisted FreeSO Launcher in your antivirus or disabled it if it is persistent**. After installing everything you should be able to turn your antivirus back on.<br/><br/>
 Alternatively, you could just run FreeSO.exe from the FreeSO installation folder (by default `C:/Program Files/FreeSO/FreeSO.exe`). **Right click it and Run as Administrator**.
 <br/><br/>If this happens to you, I would like to debug it with you. Please [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
@@ -10,6 +10,9 @@ This means the launcher cannot run the installer it just downloaded. To update, 
 * **"End of central directory signature not found" when installing a component**<br /><br />
 This means your download was cut short and corrupted as a result. Make sure you do not have any software that may be blocking downloads (some antiviruses and firewalls do this). If it's due to our servers, it should resolve itself if you try to download the component for a second or third time.<br /><br />
 In some cases, people don't have access to the launcher's resource central. You can test this out by opening https://beta.freeso.org/LauncherResourceCentral in your browser. If it loads and shows a list, then you're OK. If you can't connect to it, then your network is blocking it.
+
+* **Optional components do not have the green checkmark**<br /><br />
+These components are not supposed to have a green checkmark when installed, mostly because they will require a re-download at a later date.
 
 ## Mac OS X
 * **The Mono install takes a long time. It might have gotten stuck?**<br/><br />
