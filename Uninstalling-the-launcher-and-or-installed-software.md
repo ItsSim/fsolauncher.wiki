@@ -28,21 +28,27 @@ OpenAL can be uninstalled from the Windows Settings app.
 On Mac, to uninstall the launcher you must:
 * Delete the FreeSO Launcher.app by moving it to the trash.
 * Delete the ~/Library/Application Support/FreeSO Launcher folder.
+`sudo rm -rf /Applications/FreeSO\ Launcher.app`
+`sudo rm -rf ~/Library/Application\ Support/FreeSO\ Launcher`
 
 ### Uninstalling FreeSO
 To uninstall FreeSO, you will need to:
 * Delete the FreeSO folder (~/Documents/FreeSO)
+`sudo rm -rf ~/Documents/FreeSO`
 
 ### Uninstalling The Sims Online
 To uninstall The Sims Online, you will need to:
 * Delete the The Sims Online folder (~/Documents/The Sims Online)
+`sudo rm -rf ~/Documents/The\ Sims\ Online`
 
 ### Uninstalling Simitone
 To uninstall Simitone, you will need to:
 * Delete the Simitone folder (~/Documents/Simitone for Windows)
+`sudo rm -rf ~/Documents/Simitone\ for\ Windows`
 
 ### Uninstalling SDL
 To uninstall SDL2, you must delete the /Library/Frameworks/SDL2.framework directory.
+`sudo rm -rf /Library/Frameworks/SDL2.framework`
 
 ### Uninstalling Mono
 To uninstall Mono, you must run the following commands in a terminal window:
