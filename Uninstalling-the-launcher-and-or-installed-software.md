@@ -56,3 +56,13 @@ To uninstall Mono, you must run the following commands in a terminal window:
 `sudo rm -rf /Library/Frameworks/Mono.framework`
 <br/>`sudo pkgutil --forget com.xamarin.mono-MDK.pkg`
 <br/>`sudo rm /etc/paths.d/mono-commands`
+
+### All commands together
+`sudo rm -rf /Applications/FreeSO\ Launcher.app`<br />
+`sudo rm -rf ~/Library/Application\ Support/FreeSO\ Launcher`<br />
+`sudo rm -rf ~/Documents/FreeSO`<br />
+`sudo rm -rf ~/Documents/The\ Sims\ Online`<br />
+`sudo rm -rf ~/Documents/Simitone\ for\ Windows`<br />
+`sudo rm -rf /Library/Frameworks/SDL2.framework`<br />
+`sudo pkgutil --forget com.xamarin.mono-MDK.pkg`<br/>
+<br/>`sudo rm /etc/paths.d/mono-commands`<br/>
