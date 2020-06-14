@@ -65,4 +65,4 @@ To uninstall Mono, you must run the following commands in a terminal window:
 `sudo rm -rf ~/Documents/Simitone\ for\ Windows`<br />
 `sudo rm -rf /Library/Frameworks/SDL2.framework`<br />
 `sudo pkgutil --forget com.xamarin.mono-MDK.pkg`<br/>
-<br/>`sudo rm /etc/paths.d/mono-commands`<br/>
+`sudo rm /etc/paths.d/mono-commands`<br/>
