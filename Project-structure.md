@@ -46,8 +46,8 @@ Actual launcher source code.
   * client.js — Client-side JavaScript that runs on page load.  
 * **export/LanguagePacks** — Contains game translations for UI strings. These are copied over to the user’s installation folder when they change the language in settings.
   * **export/LanguagePacks/{Language}**
-    * **export/LanguagePacks/{Language}/FSO** — File structure that will be copied to the FreeSO installation folder
-    * **export/LanguagePacks/{Language}/TSO** — File structure that will be copied to the TSO installation folder
+    * **export/LanguagePacks/{Language}/FSO** — File structure that will be copied to the FreeSO installation folder.
+    * **export/LanguagePacks/{Language}/TSO** — File structure that will be copied to the TSO installation folder.
 * .eslintrc.js — ESLint configuration file.
 * beta.icns — FreeSO icon for macOS.
 * beta.ico — FreeSO icon for Windows.
