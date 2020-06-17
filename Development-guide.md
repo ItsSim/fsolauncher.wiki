@@ -1,0 +1,12 @@
+Welcome to the guide dedicated to getting FreeSO Launcher ready for development.
+
+## Overview
+1. [Project structure](/ItsSim/fsolauncher/wiki/Project-structure)
+2.
+3.
+4.
+
+## Requirements
+* Windows 7+ or macOS 10.10+
+* Node.js LTS 12.14
+* A code editor or IDE
