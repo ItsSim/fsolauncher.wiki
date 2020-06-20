@@ -1,6 +1,5 @@
 Detailed description of each folder and file, as of version 1.7.6. Each folder should have a README.md that also contains descriptions.
-> Upcoming version 1.8.0 will feature a complete rewrite of the code. <br /><br />This will be the first major rewrite of the application since its launch in 2016. Launcher features will remain identical, so users should not be able to notice any change. The Electron source will still follow the same philosophy and architecture as < 1.8.0, but the code quality and readability will be thoroughly improved.<br /><br />
-This change will be the last major update to the launcher and afterwards focus will be shifted towards version 2.0.0 which is a complete launcher redesign to get with the times and achieve a new modern (but still simmy!) look, of which a part of has already debuted on https://beta.freeso.org.
+> Upcoming version 1.8.0 will feature a complete rewrite of the code. <br /><br />This will be the first major rewrite of the application since its launch in 2016. Launcher features will remain identical, so users should not be able to notice any change. The Electron source will still follow the same philosophy and architecture as < 1.8.0, but the code quality and readability will be thoroughly improved.
 
 ## release
 Folder where Electron binaries are generated and where the final build is prepared.
