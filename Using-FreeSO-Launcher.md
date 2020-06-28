@@ -23,7 +23,7 @@ If for whatever reason you cannot run the launcher, please check out these alter
 To install FreeSO on Windows without using the launcher because your PC is unsupported, you’ll need to download four things:
 
 1. **.NET Framework 4.5**: if you’re unsure if your .NET framework version is up to date, update [here](https://dotnet.microsoft.com/download/dotnet-framework).
-2. **OpenAL**, which can be downloaded from [here](https://www.openal.org/downloads/).
+2. **OpenAL**, which can be downloaded from [here](https://www.openal.org/downloads/). Use the OpenAL 1.1 Windows Installer (zip).
 3. **The Sims Online**, which can be downloaded from [here](https://archive.org/download/TheSimsOnline_201802/TSO.zip).
     * To install The Sims Online, you must extract the downloaded zip using an extraction tool. [7Zip](https://www.7-zip.org/) is recommended.
     * Once extracted, you must run The Sims Online setup `Setup.exe`
