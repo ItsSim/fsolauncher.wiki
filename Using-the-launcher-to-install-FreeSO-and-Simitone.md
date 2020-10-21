@@ -1,4 +1,4 @@
-Guide dedicated to getting FreeSO or Simitone up and running. Simitone is not available for Mac at this time.
+Guide dedicated to getting FreeSO or Simitone up and running.
 
 ## Microsoft Windows
 ### FreeSO Installation
@@ -42,7 +42,7 @@ Once the launcher has been started, you'll be greeted with green tooltips explai
 
 ### Simitone Installation
 To install Simitone, head to the Simitone tab in the launcher. 
-> You need a copy of The Sims Complete Collection in **~/Documents/The Sims**. If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.
+> You need a copy of The Sims Complete Collection in **~/Documents/The Sims** (**MUST BE THE WINDOWS VERSION OF THE GAME**). If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.
 1. Click on the "Download & Install" button in the top center of the page. 
 2. When installed, the button will now show "Launch Simitone" instead of "Download & Install". Click the button to launch the game.
 
