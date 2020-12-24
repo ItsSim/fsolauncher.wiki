@@ -13,7 +13,7 @@ Once the launcher has been started, you'll be greeted with green tooltips explai
 1. Go to the Installer tab.
 2. Click the "Complete Installation" button. This will install every required component in the required order.
 >   - If you don't have OpenAL installed, the standalone OpenAL installer will pop up. Click OK to continue.
->   - If you don't have the required version of .NET Framework, the standalone .NET Framework installer will pop up. Click continue and let in install.   
+>   - If you don't have the required version of .NET Framework, the standalone .NET Framework installer will pop up. Click continue and let it install.   
 >   - Next, the file explorer will pop up, asking you to select a location to install The Sims Online. You can leave it default, which would be C:/Program Files/The Sims Online.
 >   - Once The Sims Online has finished installing, another file explorer will pop up for FreeSO. You can leave it default, which would be C:/Program Files/FreeSO.
 3. A confirmation desktop notification should appear when finished indicating that FreeSO has been installed and is ready to be launched. Click the "Play" button!
