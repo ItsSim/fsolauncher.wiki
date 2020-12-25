@@ -1,5 +1,5 @@
-Detailed description of each folder and file, as of version 1.7.6. Each folder should have a README.md that also contains descriptions.
-> Upcoming version 1.8.0 will feature a complete rewrite of the code. <br /><br />This will be the first major rewrite of the application since its launch in 2016. Launcher features will remain identical, so users should not be able to notice any change. The Electron source will still follow the same philosophy and architecture as < 1.8.0, but the code quality and readability will be thoroughly improved.
+Detailed description of each folder and file, as of version `1.7.6`. Each folder should have a README.md that also contains descriptions.
+> Upcoming version 1.8.0 will feature a complete rewrite of the code and will refresh the launcher’s design. <br /><br />This will be the first major rewrite of the application since its launch in 2016. Launcher features will remain identical, so users should not be able to notice any major changes except for a design refresh and some extra features. The Electron source will still follow the same philosophy and architecture as < 1.8.0, but the code quality and readability will be thoroughly improved.
 
 ## release
 Folder where Electron binaries are generated and where the final build is prepared.
@@ -11,39 +11,39 @@ Folder where Electron binaries are generated and where the final build is prepar
 * win32-ia32.iss — Windows Installer InnoSetup script. Generates a Windows installer for `fsolauncher-win32-ia32`.
 ## src
 Actual launcher source code.
-* **FSOLauncher** — Contains launcher code that runs in the main process.
-  * **FSOLauncher/Library** — Reusable classes to help implement launcher features.
-    * **FSOLauncher/Library/Installers** — Installer classes with full routines to install software: download - extraction - cleanup.
-      * CompleteInstaller.js — Installer that is run when clicking the `Complete Installation` button, installs everything required to play FreeSO on Windows or macOS.
-      * ExecutableInstaller.js — Runs external installers that are located in the /bin/ folder.
-      * FilePlanetInstaller.js — Installs The Sims Online from archive.org FilePlanet files.
-      * GitHubInstaller.js — Installs FreeSO from GitHub. Uses ServoInstaller.js as an alternative download if it fails.
-      * MacExtrasInstaller.js — Installs the MacExtras for macOS users. 
-      * MonoInstaller.js — Installs the Mono Framework for macOS users.
-      * RemeshesInstaller.js — Installs the remesh package zip.
-      * SDLInstaller.js — Installs SDL2 for macOS users.
-      * ServoInstaller.js — Alternative install for FreeSO. Not necessarily from Servo.
-      * SimitoneInstaller.js — Installs the latest Simitone release from GitHub.
-    * IPCBridge.js — Bridge for IPC communication from the main to the renderer process. For example, to invoke a `Modal` or take the user to another screen.
-    * Modal.js — Static class that contains all the Modals the launcher can show.
-    * Registry.js — Class that is used to check if a program is installed. On Windows it’s done via the registry. On macOS, the actual existence of the software on disk is checked.
-    * RendererEvent.js — Wrapper class for events bound in FSOLauncher/EventHandlers.js
-    * Toast.js — Toasts that can be invoked by the main process. Created for simplicity because toasts are used a lot.
+* **fsolauncher** — Contains launcher code that runs in the main process.
+  * **fsolauncher/library** — Reusable classes to help implement launcher features.
+    * **fsolauncher/library/installers** — Installer classes with full routines to install software: download - extraction - cleanup.
+      * complete-installer.js — Installer that is run when clicking the `Complete Installation` button, installs everything required to play FreeSO on Windows or macOS.
+      * executable-installer.js — Runs external installers that are located in the /bin/ folder.
+      * fileplanet-Installer.js — Installs The Sims Online from archive.org FilePlanet files.
+      * github-installer.js — Installs FreeSO from GitHub. Uses ServoInstaller.js as an alternative download if it fails.
+      * macextras-installer.js — Installs the MacExtras for macOS users. 
+      * mono-installer.js — Installs the Mono Framework for macOS users.
+      * remeshes-installer.js — Installs the remesh package zip.
+      * sdl-installer.js — Installs SDL2 for macOS users.
+      * servo-installer.js — Alternative install for FreeSO. Not necessarily from Servo.
+      * simitone-installer.js — Installs the latest Simitone release from GitHub.
+    * ipc-bridge.js — Bridge for IPC communication from the main to the renderer process. For example, to invoke a `Modal` or take the user to another screen.
+    * modal.js — Static class that contains all the Modals the launcher can show.
+    * registry.js — Class that is used to check if a program is installed. On Windows it’s done via the registry. On macOS, the actual existence of the software on disk is checked.
+    * renderer-event.js — Wrapper class for events bound in fsolauncher/event-handlers.js
+    * toast.js — Toasts that can be invoked by the main process. Created for simplicity because toasts are used a lot.
     * cabinet.js — Class that extracts cabinet files.
     * download.js — Generic download class that handles archive.org’s shortcomings.
     * unzip.js — Generic class to unzip files, using `yauzl`.
-  * EventHandlers.js — Event bindings from the renderer to the main process. 
-  * FSODetector.js — Script that detects FreeSO running on Windows, used to allow the user to change the installation path easily if they run FreeSO.exe.
-  * FSOLauncher.js — Main FreeSO class file, where most of the functionality is implemented with help from the classes in FSOLauncher/Library.
-* **FSOLauncher_UI** — Contains launcher code that runs in the renderer process.
-  * **FSOLauncher_UI/FSOLauncher_Fonts** — Fonts used across the launcher.
-  * **FSOLauncher_UI/FSOLauncher_Images** — Images used across the launcher.
-  * **FSOLauncher_UI/FSOLauncher_Sounds** — Sounds used across the launcher.
-  * **FSOLauncher_UI/FSOLauncher_Styles** — CSS styles used across the launcher. Divided by themes.
-  * **FSOLauncher_UI/vendor** — External client-side dependencies, socket.io and howler.js
-  * FSOLauncher.css — Main CSS file.
-  * FSOLauncher.pug — Launcher markup. [Uses pug syntax](https://pugjs.org/api/getting-started.html). 
-  * UIText.json — Launcher UI string translations.
+  * event-handlers.js — Event bindings from the renderer to the main process. 
+  * fsodetector.js — Script that detects FreeSO running on Windows, used to allow the user to change the installation path easily if they run FreeSO.exe.
+  * fsolauncher.js — Main FreeSO class file, where most of the functionality is implemented with help from the classes in FSOLauncher/Library.
+* **fsolauncher_ui** — Contains launcher code that runs in the renderer process.
+  * **fsolauncher_ui/fsolauncher_fonts** — Fonts used across the launcher.
+  * **fsolauncher_ui/fsolauncher_images** — Images used across the launcher.
+  * **fsolauncher_ui/fsolauncher_sounds** — Sounds used across the launcher.
+  * **fsolauncher_ui/fsolauncher_styles** — CSS styles used across the launcher. Divided by themes.
+  * **fsolauncher_ui/vendor** — External client-side dependencies, socket.io and howler.js
+  * fsolauncher.css — Main CSS file.
+  * fsolauncher.pug — Launcher markup. [Uses pug syntax](https://pugjs.org/api/getting-started.html). 
+  * uitext.json — Launcher UI string translations.
   * client.js — Client-side JavaScript that runs on page load.  
 * **export/LanguagePacks** — Contains game translations for UI strings. These are copied over to the user’s installation folder when they change the language in settings.
   * **export/LanguagePacks/{Language}**
