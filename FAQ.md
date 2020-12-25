@@ -23,3 +23,6 @@ This has been fixed in [issue #8](https://github.com/ItsSim/fsolauncher/issues/8
 
 * **I have to force-close FreeSO when I close the game from the traffic light controls.**<br/><br />
 This is a known issue and shouldn't bring any problems. Just force-close the game. A way to avoid this is to exit from the game itself instead of the traffic light controls.
+
+* **Does FreeSO work on the new Apple M1 systems?**<br/><br />
+This is a known issue and shouldn't bring any problems. Just force-close the game. A way to avoid this is to exit from the game itself instead of the traffic light controls.
