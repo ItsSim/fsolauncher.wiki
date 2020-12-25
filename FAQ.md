@@ -19,7 +19,7 @@ Optional components are not supposed to have a green checkmark when installed, s
 Mono will take a few minutes to install depending on your computer. It is normal and should be left to finish.
 
 * **I click Play on the launcher but FreeSO does not pop up.**<br/><br />
-This has been fixed in [issue #8](https://github.com/ItsSim/fsolauncher/issues/8) so it shouldn't happen with new installs, but if this is happening to you, make sure you try redownloading the launcher from https://beta.freeso.org. If it keeps happening, try reinstalling the FreeSO MacExtras from the Installer tab.
+This has been fixed in [issue #8](https://github.com/ItsSim/fsolauncher/issues/8) so it shouldn't happen with new installs, but if this is happening to you, make sure you try re-downloading the launcher from https://beta.freeso.org. If it keeps happening, try reinstalling the FreeSO MacExtras from the Installer tab.
 
 * **I have to force-close FreeSO when I close the game from the traffic light controls.**<br/><br />
 This is a known issue and shouldn't bring any problems. Just force-close the game. A way to avoid this is to exit from the game itself instead of the traffic light controls.
