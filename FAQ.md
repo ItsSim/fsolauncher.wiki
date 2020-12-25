@@ -5,7 +5,7 @@ Alternatively, you could just run FreeSO.exe from the FreeSO installation folder
 <br/><br/>If this happens to you, I would like to debug it with you. Please [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
 
 * **The launcher update downloads but it keeps asking me to update**<br /><br />
-This means the launcher cannot run the installer it just downloaded. To update, re-download the launcher from https://beta.freeso.org and reinstall it. Make sure to have no running instances of the launcher in order to reinstall. Note: this FAQ is irrelevant from 1.7.5 onwards since manual updates are now enforced instead of them being automatic.
+This means the launcher cannot run the installer it just downloaded. To update, re-download the launcher from https://beta.freeso.org and reinstall it. Make sure to have no running instances of the launcher in order to reinstall. <br/><br/>Note: this FAQ is irrelevant from 1.7.5 onwards since manual updates are now enforced instead of them being automatic.
 
 * **"End of central directory signature not found" when installing a component**<br /><br />
 This means your download was cut short and corrupted as a result. Make sure you do not have any software that may be blocking downloads (some antiviruses and firewalls do this). If it's due to our servers, it should resolve itself if you try to download the component for a second or third time.<br /><br />
