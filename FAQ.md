@@ -25,4 +25,4 @@ This has been fixed in [issue #8](https://github.com/ItsSim/fsolauncher/issues/8
 This is a known issue and shouldn't bring any problems. Just force-close the game. A way to avoid this is to exit from the game itself instead of the traffic light controls.
 
 * **Does FreeSO work on the new Apple M1 systems?**<br/><br />
-This is a known issue and shouldn't bring any problems. Just force-close the game. A way to avoid this is to exit from the game itself instead of the traffic light controls.
+There have been reports of the launcher and FreeSO working without issues on Rosetta 2. If you seem to have problems on new Apple hardware, make sure to [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
