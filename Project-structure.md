@@ -15,7 +15,7 @@ Actual launcher source code.
   * **fsolauncher/library** — Reusable classes to help implement launcher features.
     * **fsolauncher/library/installers** — Installer classes with full routines to install software: download - extraction - cleanup.
       * complete-installer.js — Installer that is run when clicking the `Complete Installation` button, installs everything required to play FreeSO on Windows or macOS.
-      * executable-installer.js — Runs external installers that are located in the /bin/ folder.
+      * executable-installer.js — Runs external installers that are located in the `/bin/` folder.
       * fileplanet-Installer.js — Installs The Sims Online from archive.org FilePlanet files.
       * github-installer.js — Installs FreeSO from GitHub. Uses ServoInstaller.js as an alternative download if it fails.
       * macextras-installer.js — Installs the MacExtras for macOS users. 
@@ -27,7 +27,7 @@ Actual launcher source code.
     * ipc-bridge.js — Bridge for IPC communication from the main to the renderer process. For example, to invoke a `Modal` or take the user to another screen.
     * modal.js — Static class that contains all the Modals the launcher can show.
     * registry.js — Class that is used to check if a program is installed. On Windows it’s done via the registry. On macOS, the actual existence of the software on disk is checked.
-    * renderer-event.js — Wrapper class for events bound in fsolauncher/event-handlers.js
+    * renderer-event.js — Wrapper class for events bound in `fsolauncher/event-handlers.js`
     * toast.js — Toasts that can be invoked by the main process. Created for simplicity because toasts are used a lot.
     * cabinet.js — Class that extracts cabinet files.
     * download.js — Generic download class that handles archive.org’s shortcomings.
