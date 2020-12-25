@@ -14,7 +14,7 @@ In some cases, people don't have access to the launcher's resource central. You 
 * **Optional components do not have the green checkmark**<br /><br />
 Optional components are not supposed to have a green checkmark when installed, so don't look for them.
 
-## Mac OS X
+## macOS X
 * **The Mono install takes a long time. It might have gotten stuck?**<br/><br />
 Mono will take a few minutes to install depending on your computer. It is normal and should be left to finish.
 
