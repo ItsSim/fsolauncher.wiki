@@ -1,5 +1,4 @@
 Detailed description of each folder and file, as of version `1.7.6`. Each folder should have a README.md that also contains descriptions.
-> Upcoming version 1.8.0 will feature a complete rewrite of the code and will refresh the launcher’s design. <br /><br />This will be the first major rewrite of the application since its launch in 2016. Launcher features will remain identical, so users should not be able to notice any major changes except for a design refresh and some extra features. The Electron source will still follow the same philosophy and architecture as < 1.8.0, but the code quality and readability will be thoroughly improved.
 
 ## release
 Folder where Electron binaries are generated and where the final build is prepared.
