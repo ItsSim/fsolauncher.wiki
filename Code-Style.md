@@ -6,7 +6,7 @@ Having ESLint installed (it’s already added as a devDependency in `package.jso
 ## Use spaces
 Always use 2 spaces for indentation.
 
-## Space between parenthesis
+## More about spaces
 * Always put spaces after commas, and on both sides of logical, comparison, string and assignment operators.
 * Put spaces on both sides of the opening and closing parentheses of if, elseif, for, and switch blocks.
 ```js
