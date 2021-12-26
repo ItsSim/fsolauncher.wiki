@@ -1,0 +1,142 @@
+
+In order for the source code of the launcher to be cohesive, there are a few rules to follow. Current code might not respect these because it was written before these guidelines.
+
+Having ESLint installed (it’s already added as a devDependency in `package.json`, so you should) and a formatter enabled should normalize everything when you’re coding.
+
+## Use spaces
+Always use 2 spaces for indentation.
+
+## Space between parenthesis
+* Always put spaces after commas, and on both sides of logical, comparison, string and assignment operators.
+* Put spaces on both sides of the opening and closing parentheses of if, elseif, for, and switch blocks.
+```js
+function download() {
+  return new Promise( ( resolve, reject ) => {
+    this.dl.run();
+    this.dl.events.on( 'error', () => {} );
+    this.dl.events.on( 'end', _fileName => {
+      if ( this.dl.hasFailed() ) {
+        return reject( global.locale.FSO_NETWORK_ERROR );
+      }
+      resolve();
+    } );
+    this.updateDownloadProgress();
+  } );
+}
+```
+
+## Use const/let instead of var
+```js
+const somethingThatWontChange = "";
+let somethingThatWillChange = "";
+```
+
+## No unused variables
+Don’t leave unused variables, delete them.
+If you must keep them unused, comment them out and explain why in the comment.
+
+## Prefer single object arguments instead of many arguments
+When a function requires many arguments, a single object should be used as the argument:
+```js
+function someFnWithManyParameters( { param1, param2, param3, param4 } ) {}
+
+someFnWithManyParameters( {
+  param1: "Some param",
+  param2: 2,
+  param3: await api.getSomething(),
+  param4: somethingElse
+} );
+```
+
+## Use the function factory pattern where possible instead of classes.
+Some examples in the repo:
+[download.js](https://github.com/ItsSim/fsolauncher/blob/master/src/fsolauncher/library/download.js)
+[unzip.js](https://github.com/ItsSim/fsolauncher/blob/master/src/fsolauncher/library/unzip.js)
+
+Note that dependencies shouldn’t be directly imported (`require`d) and used inside the function. The previous examples do not respect that, but will be corrected in future versions of the launcher. Here’s a correct example:
+
+utils/download.js
+```js
+// No requires in top of file.
+
+function makeDownload( { http } ) {
+  return function download( { originUrl } ) {
+    // Some init code here.
+    const dl = http.get( originUrl );
+
+    // Define functions.
+    function run() {
+      return dl.start();
+    }
+
+    function getProgress() {
+      return dl.getProgress();
+    }
+
+    return {
+      // These functions will be usable outside.
+      run,
+      getProgress
+    }
+  }
+}
+```
+
+utils/index.js
+```js
+// Here the dependencies can be imported and initialized for the download function to use.
+const someHttpClient = require( 'some-http-client');
+const makeDownload = require( './download' );
+
+// Preconfigure and initiate the httpClient.
+const http = httpClient( { defaultHeaders: { 'auth': 'bearer ...' } } );
+
+module.exports = {
+  // Pass in the already configured httpClient.
+  download: makeDownload( { http } ),
+
+  // ... the same for any other file in utils/
+}
+```
+
+main.js
+```js
+// Import the download function.
+const { download } = require( './utils' );
+
+// Use it, passing in parameters needed for the download.
+const response = download( { originUrl: 'https://example.com/somefile.mp3' } );
+```
+
+## Always define types in comments.
+Always define types in function comments for parameters and return types.
+
+Since we do not use TypeScript, defining types in comments is the next best thing. Visual Studio Code will provide code-completion and Intellisense features when types are provided this way:
+```js
+/**
+ * Runs a child process and returns the output.
+ *
+ * @param {string} file File to run.
+ * @returns {Promise} Promise that resolves when the process has finished.
+ */
+function run( file ) {
+  return new Promise( ( resolve, _reject ) => {
+    const child = require( 'child_process' ).exec( file, { cwd: 'bin' } );
+    child.on( 'close', _code => resolve() );
+    child.stderr.on( 'data', data => console.log( 'stdout: ' + data ) );
+  } );
+}
+```
+
+## Use multi-line and single-line comments adequately.
+```js
+/**
+ * This is a multiline comment.
+ * Second line of this comment
+ */
+
+// This is a single line comment.
+```
+
+Classes and functions should always have multi-line comments preceding them, such as the previous example `run()`.
+
