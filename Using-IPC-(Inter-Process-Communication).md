@@ -5,7 +5,7 @@ The renderer processes run our `BrowserWindow`s, i.e. our client code (HTML, CSS
 
 Renderer processes do not have access to Node.js APIs, but can run JavaScript just like any other real browser, and can fetch data from external APIs, for example.
 
-The launcher client code is contained in the `src/fsolauncher_ui` folder, mainly in the `fsolauncher_ui/client.js` file.
+The launcher client code is contained in the `src/fsolauncher_ui` folder, mainly in the `src/fsolauncher_ui/client.js` file.
 
 ## Main Process
 The main process, however, does have access to Node.js, and is essentially the Node.js backend for these renderer processes. All filesystem operations and anything needing Node.js APIs (and Node.js module dependencies) will be done here.
