@@ -1,5 +1,5 @@
 
-In order for the source code of the launcher to be cohesive, there are a few rules to follow. Current code might not respect these because it was written before these guidelines.
+In order for the source code of the launcher to be cohesive, there are a few rules to follow. Current code might not respect these because it was written before these guidelines, but should be revised and refactored eventually.
 
 Having ESLint installed (it’s already added as a devDependency in `package.json`, so you should) and a formatter enabled should normalize everything when you’re coding.
 
