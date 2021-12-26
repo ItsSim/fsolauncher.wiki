@@ -51,7 +51,7 @@ someFnWithManyParameters( {
 } );
 ```
 
-## Use the function factory pattern where possible instead of classes.
+## Use the factory function pattern where possible instead of classes.
 Some examples in the repo:
 [download.js](https://github.com/ItsSim/fsolauncher/blob/master/src/fsolauncher/library/download.js)
 [unzip.js](https://github.com/ItsSim/fsolauncher/blob/master/src/fsolauncher/library/unzip.js)
@@ -115,6 +115,28 @@ const myFileDownload = download( { originUrl: 'https://example.com/someFile.zip'
 myFileDownload.run();
 console.log( myFileDownload.getProgress() );
 ```
+
+### Inheritance using factory functions
+Inheritance (if really necessary...) can be achieved in this manner (completely different example):
+```js
+const Person = (name) => {
+  const sayName = () => console.log(`my name is ${name}`)
+  return {sayName}
+}
+
+const Nerd = (name) => {
+  // simply create a person and pull out the sayName function with destructuring assignment syntax!
+  const {sayName} = Person(name)
+  const doSomethingNerdy = () => console.log('nerd stuff')
+  return {sayName, doSomethingNerdy}
+}
+
+const jeff = Nerd('jeff')
+
+jeff.sayName() //my name is jeff
+jeff.doSomethingNerdy() // nerd stuff
+```
+Source: https://www.theodinproject.com/paths/full-stack-javascript/courses/javascript/lessons/factory-functions-and-the-module-pattern
 
 ## Always define types in comments.
 Always define types in function comments for parameters and return types.
