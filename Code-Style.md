@@ -64,6 +64,7 @@ utils/download.js
 
 // The http client used is imported here.
 function makeDownload( { http } ) {
+  // Here we return the actual download function that now has access to the http dependency.
   return function download( { originUrl } ) {
     // Some init code here.
     const dl = http.get( originUrl );
