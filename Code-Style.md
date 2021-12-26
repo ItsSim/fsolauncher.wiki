@@ -59,6 +59,7 @@ utils/download.js
 ```js
 // No requires in top of file.
 
+// The http client used is imported here.
 function makeDownload( { http } ) {
   return function download( { originUrl } ) {
     // Some init code here.
