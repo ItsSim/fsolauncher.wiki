@@ -70,7 +70,7 @@ function makeDownload( { http } ) {
     }
 
     function getProgress() {
-      return dl.getProgress();
+      return dl.getProgress().toFixed(2);
     }
 
     return {
@@ -105,7 +105,9 @@ main.js
 const { download } = require( './utils' );
 
 // Use it, passing in parameters needed for the download.
-const response = download( { originUrl: 'https://example.com/somefile.mp3' } );
+const downloadMp3 = download( { originUrl: 'https://example.com/somefile.mp3' } );
+downloadMp3.run();
+console.log( downloadMp3.getProgress() );
 ```
 
 ## Always define types in comments.
