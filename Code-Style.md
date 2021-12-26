@@ -3,6 +3,19 @@ In order for the source code of the launcher to be cohesive, there are a few rul
 
 Having ESLint installed (it’s already added as a devDependency in `package.json`, so you should) and a formatter enabled should normalize everything when you’re coding.
 
+### Overview
+* [Use 2 spaces for indentation.](#use-2-spaces-for-indentation)
+* [Use CRLF file endings.](#use-crlf-file-endings)
+* [Use const/let instead of var.](#use-constlet-instead-of-var)
+* [No unused variables.](#no-unused-variables)
+* [Prefer single object arguments instead of many arguments.](#prefer-single-object-arguments-instead-of-many-arguments)
+* [Use the factory function pattern where possible instead of classes.](#use-the-factory-function-pattern-where-possible-instead-of-classes)
+* [Always define types in comments.](#always-define-types-in-comments)
+* [Use multi-line and single-line comments adequately.](#use-multi-line-and-single-line-comments-adequately)
+
+<br />
+
+# Code Style
 ## Use 2 spaces for indentation.
 Always use 2 spaces for indentation (this is configurable in Visual Studio Code).
 
