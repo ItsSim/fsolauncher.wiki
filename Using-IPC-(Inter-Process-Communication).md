@@ -1,7 +1,7 @@
 Electron applications are divided into two parts: the **main** process and the **renderer** process(es). 
 
 ## Renderer Processes
-The renderer processes run our `BrowserWindow`s, i.e. our client code (HTML, CSS and client JavaScript).
+The renderer processes run our `BrowserWindow`s, meaning our client code (HTML, CSS and client JavaScript), code that would run on a normal browser.
 
 Renderer processes do not have access to Node.js APIs, but can run JavaScript just like any other real browser, and can fetch data from external APIs, for example.
 
