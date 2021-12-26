@@ -3,10 +3,13 @@ In order for the source code of the launcher to be cohesive, there are a few rul
 
 Having ESLint installed (it’s already added as a devDependency in `package.json`, so you should) and a formatter enabled should normalize everything when you’re coding.
 
-## Use spaces
-Always use 2 spaces for indentation.
+## Use 2 spaces for indentation.
+Always use 2 spaces for indentation (this is configurable in Visual Studio Code).
 
-## More about spaces
+## Use CRLF file endings.
+Always use CRLF for file endings (this is configurable in Visual Studio Code).
+
+## More about spaces.
 * Always put spaces after commas, and on both sides of logical, comparison, string and assignment operators.
 * Put spaces on both sides of the opening and closing parentheses of if, elseif, for, and switch blocks.
 ```js
@@ -25,17 +28,17 @@ function download() {
 }
 ```
 
-## Use const/let instead of var
+## Use const/let instead of var.
 ```js
 const somethingThatWontChange = "";
 let somethingThatWillChange = "";
 ```
 
-## No unused variables
+## No unused variables.
 Don’t leave unused variables, delete them.
 If you must keep them unused, comment them out and explain why in the comment.
 
-## Prefer single object arguments instead of many arguments
+## Prefer single object arguments instead of many arguments.
 When a function requires many arguments, a single object should be used as the argument:
 ```js
 function someFnWithManyParameters( { param1, param2, param3, param4 } ) {}
