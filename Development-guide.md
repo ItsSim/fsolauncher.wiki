@@ -3,7 +3,7 @@ Welcome to the guide dedicated to getting FreeSO Launcher ready for development.
 ## Overview
 1. [Project structure](/ItsSim/fsolauncher/wiki/Project-structure)
 2. [Code style](https://github.com/ItsSim/fsolauncher/wiki/Code-Style)
-3.
+3. [Using IPC (Inter-Process Communication)](https://github.com/ItsSim/fsolauncher/wiki/Using-IPC-(Inter-Process-Communication))
 4.
 
 ## Requirements
