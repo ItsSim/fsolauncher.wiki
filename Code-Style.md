@@ -6,10 +6,7 @@ Having ESLint installed (it’s already added as a devDependency in `package.jso
 ## Use 2 spaces for indentation.
 Always use 2 spaces for indentation (this is configurable in Visual Studio Code).
 
-## Use CRLF file endings.
-Always use CRLF for file endings (this is configurable in Visual Studio Code).
-
-## More about spaces.
+### More about spaces
 * Always put spaces after commas, and on both sides of logical, comparison, string and assignment operators.
 * Put spaces on both sides of the opening and closing parentheses of if, elseif, for, and switch blocks.
 ```js
@@ -27,6 +24,9 @@ function download() {
   } );
 }
 ```
+
+## Use CRLF file endings.
+Always use CRLF for file endings (this is configurable in Visual Studio Code).
 
 ## Use const/let instead of var.
 ```js
