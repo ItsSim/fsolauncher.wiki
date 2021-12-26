@@ -105,11 +105,11 @@ main.js
 const { download } = require( './utils' );
 
 // Use it, passing in parameters needed for the download.
-const downloadMp3 = download( { originUrl: 'https://example.com/somefile.mp3' } );
+const myFileDownload = download( { originUrl: 'https://example.com/someFile.zip' } );
 
 // Call the public functions.
-downloadMp3.run();
-console.log( downloadMp3.getProgress() );
+myFileDownload.run();
+console.log( myFileDownload.getProgress() );
 ```
 
 ## Always define types in comments.
