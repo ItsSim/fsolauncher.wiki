@@ -84,7 +84,7 @@ function makeDownload( { http } ) {
 
 utils/index.js
 ```js
-// Here the dependencies can be imported and initialized for the download function to use.
+// Here the dependencies can be imported and initialized for functions in utils/ to use.
 const someHttpClient = require( 'some-http-client');
 const makeDownload = require( './download' );
 
