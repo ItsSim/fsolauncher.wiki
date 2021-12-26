@@ -142,7 +142,7 @@ Source: https://www.theodinproject.com/paths/full-stack-javascript/courses/javas
 ## Always define types in comments.
 Always define types in function comments for parameters and return types.
 
-Since we do not use TypeScript, defining types in comments is the next best thing. Visual Studio Code will provide code-completion and Intellisense features when types are provided this way:
+Since we do not use TypeScript, defining types in comments is the next best thing. Visual Studio Code will provide code-completion features and will be aware of types when provided this way:
 ```js
 /**
  * Runs a child process and returns the output.
