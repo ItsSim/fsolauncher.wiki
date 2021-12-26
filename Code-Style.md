@@ -89,7 +89,7 @@ const someHttpClient = require( 'some-http-client');
 const makeDownload = require( './download' );
 
 // Preconfigure and initiate the httpClient.
-const http = httpClient( { defaultHeaders: { 'auth': 'bearer ...' } } );
+const http = someHttpClient( { defaultHeaders: { 'auth': 'bearer ...' } } );
 
 module.exports = {
   // Pass in the already configured httpClient.
