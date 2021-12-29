@@ -88,7 +88,7 @@ As an example, here’s the Home tab page:
           #rss-root
       #did-you-know(style='display:none')
 ```
-* Give the element a the id, starting with the value you set in the `page-trigger` attribute for the sidebar tab element. This is how a tab is linked to a page. Use the following format: `#<page-trigger-value>-page`. The home page’s is `#home-page`, the installer’s is `#installer-page`, etc...
+* Give the element an id, starting with the value you set in the `page-trigger` attribute for the sidebar tab element. This is how a tab is linked to a page. Use the following format: `#<page-trigger-value>-page`. The home page’s is `#home-page`, the installer’s is `#installer-page`, etc...
 * Add an `h1.jumbotron`, which contains the title and small text (description). This is the element that appears right on top of the content.
 * Add the page-content element: `.page-content(style='position:relative')`. The page content will go inside this element.
   - At this point, you’re free to add anything you want inside the `.page-content` element. You can divide it into columns, for example, like the home page has, to divide the content.
