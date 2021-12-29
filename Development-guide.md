@@ -5,7 +5,8 @@ Welcome to the guide dedicated to getting FreeSO Launcher ready for development.
 2. [Code style](https://github.com/ItsSim/fsolauncher/wiki/Code-Style)
 3. [Using IPC (Inter-Process Communication)](https://github.com/ItsSim/fsolauncher/wiki/Using-IPC-(Inter-Process-Communication))
 4. [Using Modals](https://github.com/ItsSim/fsolauncher/wiki/Using-Modals)
-5. 
+5. [Creating Sidebar Tabs and Pages](https://github.com/ItsSim/fsolauncher/wiki/Creating-Sidebar-Tabs-and-Pages)
+6. 
 
 ## Requirements
 * Windows 7+ or macOS 10.10+
