@@ -5,7 +5,8 @@ Alternatively, you could just run FreeSO.exe from the FreeSO installation folder
 <br/><br/>If this happens to you, I would like to debug it with you. Please [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.<br />
 > **UPDATE:** A way to work around this is to install every component in its default folder. When the file chooser pops up to choose a folder, don’t change or choose anything, just click the "Install here" button for each component.
 
-<img src="https://user-images.githubusercontent.com/35347872/133774012-495396ae-d3a6-4cc7-9d7e-06bb9a62c99a.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/133774012-495396ae-d3a6-4cc7-9d7e-06bb9a62c99a.png" width="600" />
+
+<img src="https://i.imgur.com/SBECy6a.png" data-canonical-src="https://i.imgur.com/SBECy6a.png" width="600" />
 <br /><br />
 
 * **The launcher update downloads but it keeps asking me to update**<br /><br />
