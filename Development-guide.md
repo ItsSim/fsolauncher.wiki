@@ -8,6 +8,7 @@ Welcome to the guide dedicated to getting FreeSO Launcher ready for development.
 5. [Creating Sidebar Tabs and Pages](https://github.com/ItsSim/fsolauncher/wiki/Creating-Sidebar-Tabs-and-Pages)
 6. [Creating Installers](https://github.com/ItsSim/fsolauncher/wiki/Creating-Installers)
 7. [How to Contribute (CONTRIBUTING.md)](https://github.com/ItsSim/fsolauncher/blob/master/CONTRIBUTING.md)
+8. [Debugging](https://github.com/ItsSim/fsolauncher/wiki/Debugging).
 
 ## Requirements
 * Windows 7+ or macOS 10.10+
