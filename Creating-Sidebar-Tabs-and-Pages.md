@@ -2,7 +2,7 @@ While there aren’t any current plans to add more sidebar tabs to the launcher,
 
 To add a whole new sidebar tab and page to the launcher, it’s done entirely in the fsolauncher.pug file:
 
-## 1. Add a tab to the sidebar.
+## 1. Add a tab to the sidebar
 
 The sidebar element is `ul#sidebar`. It’s an unordered list HTML element. You can add a list element (\<li>) in it to add a new tab.
 
@@ -64,7 +64,7 @@ li(page-trigger='installer')
 * Add an icon for the tab. The launcher uses [material icons](https://fonts.google.com/icons), but you can also include custom SVG icons, as seen in the Simitone tab element.
 * Add the text for tab. #{} means it’s a locale value, taken from uitext.json. Every string in the launcher .pug file should be obtained from locale values.
 
-## 2. Add a page with content.
+## 2. Add a page with content
 Having a sidebar tab that links to nowhere won’t do anything, you actually need a page linked to it.
 
 The way to create a page with content is to add an element with the `.page` class to the `#content` container element with the `display: none` inline style.
