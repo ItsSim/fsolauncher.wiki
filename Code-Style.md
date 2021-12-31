@@ -41,7 +41,7 @@ function download() {
 ## Use CRLF file endings
 Always use CRLF for file endings (this is configurable in Visual Studio Code).
 
-## Use const/let instead of var.
+## Use const/let instead of var
 ```js
 const somethingThatWontChange = "";
 let somethingThatWillChange = "";
