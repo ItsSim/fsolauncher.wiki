@@ -1,4 +1,4 @@
-Welcome to the guide dedicated to getting FreeSO Launcher ready for development.
+Welcome to the guide dedicated to getting ready to contribute to the FreeSO Launcher codebase.
 
 ## Overview
 1. [Project structure](/ItsSim/fsolauncher/wiki/Project-structure)
