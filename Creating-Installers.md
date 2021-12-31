@@ -293,6 +293,7 @@ div
           .tick.installed
               i.material-icons done
 ```
+* Make sure it looks good in Dark Mode as well! (Open Beta Dark and Halloween themes). Use the appropriate .css files in src/fsolauncher_ui/fsolauncher_styles/fsolauncher_themes to create overrides for when these themes are used.
 
 ## Done
 Having followed these steps, users should be able to install the new component through the Complete Installer and individually, using the Installer page.
