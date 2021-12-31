@@ -295,4 +295,4 @@ div
 ```
 
 ## Done
-Having followed this steps, users should be able to install the new component through the Complete Installer and individually, using the Installer page.
+Having followed these steps, users should be able to install the new component through the Complete Installer and individually, using the Installer page.
