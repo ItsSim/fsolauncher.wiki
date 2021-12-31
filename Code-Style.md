@@ -16,7 +16,7 @@ Having ESLint installed (it’s already added as a devDependency in `package.jso
 <br />
 
 # Code Style
-## Use 2 spaces for indentation.
+## Use 2 spaces for indentation
 Always use 2 spaces for indentation (this is configurable in Visual Studio Code).
 
 ### More about spaces
@@ -38,7 +38,7 @@ function download() {
 }
 ```
 
-## Use CRLF file endings.
+## Use CRLF file endings
 Always use CRLF for file endings (this is configurable in Visual Studio Code).
 
 ## Use const/let instead of var.
@@ -47,11 +47,11 @@ const somethingThatWontChange = "";
 let somethingThatWillChange = "";
 ```
 
-## No unused variables.
+## No unused variables
 Don’t leave unused variables, delete them.
 If you must keep them unused, comment them out and explain why in the comment.
 
-## Prefer single object arguments instead of many arguments.
+## Prefer single object arguments instead of many arguments
 When a function requires many arguments, a single object should be used as the argument:
 ```js
 function someFnWithManyParameters( { param1, param2, param3, param4 } ) {}
@@ -64,7 +64,7 @@ someFnWithManyParameters( {
 } );
 ```
 
-## Use the factory function pattern where possible instead of classes.
+## Use the factory function pattern where possible instead of classes
 Some examples in the repo:
 [download.js](https://github.com/ItsSim/fsolauncher/blob/master/src/fsolauncher/library/download.js)
 [unzip.js](https://github.com/ItsSim/fsolauncher/blob/master/src/fsolauncher/library/unzip.js)
@@ -152,7 +152,7 @@ jeff.doSomethingNerdy() // nerd stuff
 ```
 Source: https://www.theodinproject.com/paths/full-stack-javascript/courses/javascript/lessons/factory-functions-and-the-module-pattern
 
-## Always define types in comments.
+## Always define types in comments
 Always define types in function comments for parameters and return types.
 
 Since we do not use TypeScript, defining types in comments is the next best thing. Visual Studio Code will provide code-completion features and will be aware of types when provided this way:
@@ -172,7 +172,7 @@ function run( file ) {
 }
 ```
 
-## Use multi-line and single-line comments adequately.
+## Use multi-line and single-line comments adequately
 ```js
 /**
  * This is a multiline comment.
