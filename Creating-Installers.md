@@ -170,7 +170,7 @@ In src/fsolauncher/fsolauncher.js, add the Component Name and Code in `getPretty
 getPrettyName( Component ) {
   switch ( Component ) {
     case 'MCO': // Represents "MyCOmponent".
-      return "MyComponent";
+      return "My Component";
       // ... all the other components.
   }
 }
