@@ -265,7 +265,7 @@ case 'MCO': { // Switch case for MCO (a.k.a. MyComponent).
 
 ## 6. Add the component to the "Complete Installation" flow
 If the component is required to install FreeSO, add it to the complete installation flow.
-If it’s an optional component, just skip to step 7.
+If it’s an optional component (like the RemeshPackage installer), just skip to step 7.
 
 Edit the src/fsolauncher/library/installers/complete-installer.js file to add a new step that installs your new component.
 
