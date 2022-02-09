@@ -1,6 +1,6 @@
 The process of adding a new component is quite cumbersome and should be refactored into a much more maintainable structure. The best way to make sure you’re doing it right is to check installers that are already created in the repo and working currently, and base yours off of them.
 
-Here are examples of the steps to add a new installer that install a new component named "MyComponent", with "MCO" as its internal component code.
+Here are examples of the steps to add a new installer that install a new example component named "MyComponent", with "MCO" as its internal component code.
 
 ## 1. Create an installer class
 Installers are created as JavaScript classes that respect the following contract:
