@@ -12,8 +12,8 @@ Here’s an example of an Installer that downloads a .zip and extracts it in a p
 ```js
 // Require class dependencies.
 const Modal = require( '../modal' );
-const download = require( '../download' )();
-const unzip = require( '../unzip' )();
+const download = require( '../download' );
+const unzip = require( '../unzip' );
 
 /**
  * Downloads and installs MyComponent.
