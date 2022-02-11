@@ -225,8 +225,8 @@ static getInstalled() {
     }
 
     Promise.all( Promises )
-      .then( a => resolve( a ) )
-      .catch( err => reject( err ) );
+      .then( resolve )
+      .catch( reject );
   } );
 }
 ```
