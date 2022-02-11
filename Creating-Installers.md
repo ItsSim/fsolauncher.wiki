@@ -47,7 +47,7 @@ class MyComponentInstaller {
    * @param {number} percentage
    */
   createProgressItem( message, percentage ) {
-    this.FSOLauncher.View.addProgressItem(
+    this.FSOLauncher.IPC.addProgressItem(
       'FSOProgressItem' + this.id, // Include the id to avoid collisions.
       'My Zipped File', // The download’s name.
       'Installing in' + this.path, // The download’s info text. Remains static throughout the installation.
@@ -115,7 +115,7 @@ class MyComponentInstaller {
     this.createProgressItem( 'Installation finished!', 100 );
 
     // Mark the progress item as finished.
-    this.FSOLauncher.View.stopProgressItem( 'FSOProgressItem' + this.id );
+    this.FSOLauncher.IPC.stopProgressItem( 'FSOProgressItem' + this.id );
 
     // Update the installed programs list.
     this.FSOLauncher.updateInstalledPrograms();
@@ -149,7 +149,7 @@ class MyComponentInstaller {
     this.createProgressItem( 'Failed to install MyComponent.', 100 );
 
     // Mark the progress item as finished (errored out).
-    this.FSOLauncher.View.stopProgressItem( 'FSOProgressItem' + this.id );
+    this.FSOLauncher.IPC.stopProgressItem( 'FSOProgressItem' + this.id );
 
     // Remove the task from the task array. Pass in the component’s name.
     this.FSOLauncher.removeActiveTask( 'Simitone' );
@@ -247,7 +247,7 @@ case 'MCO': { // Switch case for MCO (a.k.a. MyComponent).
   );
 
   // Navigate to the downloads page once this installation starts.
-  this.View.changePage( 'downloads' );
+  this.IPC.changePage( 'downloads' );
 
   return new Promise( async ( resolve, reject ) => {
     try {
