@@ -15,7 +15,7 @@ class Modal {
    * Modal dialog to ask for a response from the user.
    */
   static showMyInteractiveModal() {
-    Modal.View.sendModal(
+    Modal.IPC.sendModal(
       'The Modal title',
       'The Modal body',
       'Affirmative answer', // or global.locale.MODAL_OK / global.locale.MODAL_START
@@ -28,7 +28,7 @@ class Modal {
    * Modal dialog to only inform the user.
    */
   static showMyInformativeModal() {
-    Modal.View.sendModal(
+    Modal.IPC.sendModal(
       'The Modal title',
       'The Modal body',
       'Close' // or global.locale.MODAL_OK
