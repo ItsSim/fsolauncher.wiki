@@ -51,12 +51,8 @@ To receive the IPC event, this is done in `src/fsolauncher/event-handlers.js`. Y
 class EventHandlers {
   /**
    * Defines all the currently supported client events.
-   * 
-   * @param {FSOLauncher} FSOLauncher The FSOLauncher instance.
    */
-  defineEvents( FSOLauncher ) {
-    this.FSOLauncher = FSOLauncher;
-
+  defineEvents() {
     const onModalResponseId = new RendererEvent( 'MODAL_RESPONSE_ID' );
 
     onModalResponseId
