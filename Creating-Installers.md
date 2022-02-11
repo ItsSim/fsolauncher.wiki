@@ -167,8 +167,8 @@ class MyComponentInstaller {
 In src/fsolauncher/fsolauncher.js, add the Component Name and Code in `getPrettyName()`. The code should be only a single word.
 
 ```js
-getPrettyName( Component ) {
-  switch ( Component ) {
+getPrettyName( componentCode ) {
+  switch ( componentCode ) {
     case 'MCO': // Represents "MyCOmponent".
       return "My Component";
       // ... all the other components.
@@ -178,7 +178,7 @@ getPrettyName( Component ) {
 ## 3. Add dependencies, if any
 Modify `fireInstallModal()` to add any dependencies (on other components) this component has.
 ```js
-switch ( Component ) {
+switch ( componentCode ) {
   case 'MCO': 
     // For our example, let’s say we require FreeSO to be installed.
     if ( !this.isInstalled['FSO'] ) missing.push( this.getPrettyName( 'FSO' ) );
@@ -197,7 +197,7 @@ if ( [ // Components that require internet access.
   'MacExtras',
   'SDL',
   'MCO', // Added MCO (a.k.a. MyComponent) here.
-].indexOf( Component ) > -1 && !this.hasInternet ) {
+].indexOf( componentCode ) > -1 && !this.hasInternet ) {
   return Modal.showNoInternet();
 }
 ```
