@@ -11,6 +11,7 @@ Welcome to the guide dedicated to getting ready to contribute to the FreeSO Laun
 8. [How to Contribute (CONTRIBUTING.md)](https://github.com/ItsSim/fsolauncher/blob/master/CONTRIBUTING.md)
 9. [Branching Strategy: Main and Develop Branches](https://github.com/ItsSim/fsolauncher/wiki/Branching-Strategy:-Main-and-Develop-Branches)
 10. [Continuous Integration and Delivery](https://github.com/ItsSim/fsolauncher/wiki/Continuous-Integration-and-Delivery)
+11. [Versioning](https://github.com/ItsSim/fsolauncher/wiki/Versioning)
 
 ## Requirements
 * Windows 7+ or macOS 10.10+
