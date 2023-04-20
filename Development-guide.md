@@ -9,8 +9,10 @@ Welcome to the guide dedicated to getting ready to contribute to the FreeSO Laun
 6. [Creating Installers](https://github.com/ItsSim/fsolauncher/wiki/Creating-Installers)
 7. [Debugging](https://github.com/ItsSim/fsolauncher/wiki/Debugging)
 8. [How to Contribute (CONTRIBUTING.md)](https://github.com/ItsSim/fsolauncher/blob/master/CONTRIBUTING.md)
+9. [Branching Strategy: Main and Develop Branches](https://github.com/ItsSim/fsolauncher/wiki/Branching-Strategy:-Main-and-Develop-Branches)
+10. [Continuous Integration and Delivery](https://github.com/ItsSim/fsolauncher/wiki/Continuous-Integration-and-Delivery)
 
 ## Requirements
 * Windows 7+ or macOS 10.10+
-* Node.js LTS 12.14
+* Node.js LTS 12.14+
 * Visual Studio Code
