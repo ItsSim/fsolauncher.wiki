@@ -24,4 +24,4 @@ Mono will take a few minutes to install depending on your computer. It is normal
 This is a known issue and shouldn't bring any problems. Just force-close the game. A way to avoid this is to exit from the game itself instead of the traffic light controls.
 
 ## **Does FreeSO work on the new Apple M1 systems?**<br/>
-Yes, FreeSO works without major issues on Rosetta 2. If you seem to have problems on new Apple hardware, make sure to [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
+Yes, FreeSO works without major issues on M1. If you seem to have problems on new Apple hardware, make sure to [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
