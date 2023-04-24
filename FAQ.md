@@ -1,4 +1,15 @@
 # Microsoft Windows
+## "Windows protected your PC"
+On Windows, when trying to open the launcher for the first time, this window might appear:
+
+<img src="https://user-images.githubusercontent.com/35347872/234026326-a13d9549-4799-472c-8d86-6ec44dac31ee.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234026326-a13d9549-4799-472c-8d86-6ec44dac31ee.png" width="300" />
+
+This is because the launcher is not signed. Signing applications costs developers hundreds of dollars and &ndash; for an open-source project &ndash; it is not viable. But be assured that the launcher is safe to run, and the source code is publicly available in this repository to be reviewed if necessary.
+
+To be able to open the launcher, you need to click "More info" and then "Run anyway"
+
+<img src="https://user-images.githubusercontent.com/35347872/234026408-3aaedef7-c327-4711-8d22-bc628cae5fd4.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234026408-3aaedef7-c327-4711-8d22-bc628cae5fd4.png" width="300" />
+
 ## I can't run the game because the launcher does not detect the components as installed
 ## No green check marks in the Installer tab<br />
 This seems to happen to very few people, but it indicates a problem when trying to access your Windows Registry most likely due to some permissions rule or sandboxing. **Please make sure you have whitelisted FreeSO Launcher in your antivirus or disabled it if it is persistent**. After installing everything you should be able to turn your antivirus back on.<br/><br/>
@@ -17,6 +28,17 @@ In some cases, people don't have access to the launcher's resource central. You 
 Optional components are not supposed to have a green checkmark when installed, so don't look for them.
 
 # macOS X
+## **"FreeSO Launcher" cannot be opened because the develop cannot be verified**<br />
+On macOS, when trying to open the launcher for the first time, this window might appear:
+
+![image](https://user-images.githubusercontent.com/35347872/234024426-64857f5a-558a-4e0a-af86-ca5b6c42ca3e.png)
+
+This is because the launcher is not signed. Signing applications costs developers hundreds of dollars and &ndash; for an open-source project &ndash; it is not viable. But be assured that the launcher is safe to run, and the source code is publicly available in this repository to be reviewed if necessary.
+
+To be able to open the launcher, you need to go to your Mac System Preferences > Security & Privacy and click "Open anyway"
+
+<img src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" width="400" />
+
 ## **The Mono install takes a long time. Is it stuck?**<br/>
 Mono will take a few minutes to install depending on your computer. It is normal and should be left to finish.
 
