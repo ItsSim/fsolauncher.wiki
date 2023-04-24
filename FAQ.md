@@ -39,7 +39,7 @@ To be able to open the launcher, you need to go to your Mac System Preferences >
 
 <img src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" width="400" />
 
-## **The Mono install takes a long time. Is it stuck?**<br/>
+## **The Mono install is taking a long time. Is it stuck?**<br/>
 Mono will take a few minutes to install depending on your computer. It is normal and should be left to finish.
 
 ## **I have to force-close FreeSO when I close the game from the traffic light controls.**<br/>
