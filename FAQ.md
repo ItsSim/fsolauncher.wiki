@@ -4,7 +4,7 @@ On Windows, when trying to open the launcher for the first time, this window mig
 
 <img src="https://user-images.githubusercontent.com/35347872/234026326-a13d9549-4799-472c-8d86-6ec44dac31ee.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234026326-a13d9549-4799-472c-8d86-6ec44dac31ee.png" width="300" />
 
-This is because the launcher is not signed. Signing applications costs developers hundreds of dollars and &ndash; for an open-source project &ndash; it is not viable. But be assured that the launcher is safe to run, and the source code is publicly available in this repository to be reviewed if necessary.
+This is because the launcher is not signed. Signing applications costs developers hundreds of dollars and &ndash; for an open-source project &ndash; it is not viable. However, rest assured that the launcher is safe to run, and the source code is publicly available in this repository to be reviewed if necessary.
 
 To be able to open the launcher, you need to click "More info" and then "Run anyway"
 
@@ -33,7 +33,7 @@ On macOS, when trying to open the launcher for the first time, this window might
 
 ![image](https://user-images.githubusercontent.com/35347872/234024426-64857f5a-558a-4e0a-af86-ca5b6c42ca3e.png)
 
-This is because the launcher is not signed. Signing applications costs developers hundreds of dollars and &ndash; for an open-source project &ndash; it is not viable. But be assured that the launcher is safe to run, and the source code is publicly available in this repository to be reviewed if necessary.
+This is because the launcher is not signed. Signing applications costs developers hundreds of dollars and &ndash; for an open-source project &ndash; it is not viable. However, rest assured that the launcher is safe to run, and the source code is publicly available in this repository to be reviewed if necessary.
 
 To be able to open the launcher, you need to go to your Mac System Preferences > Security & Privacy and click "Open anyway"
 
