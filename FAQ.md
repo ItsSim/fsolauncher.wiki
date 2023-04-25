@@ -21,7 +21,7 @@ This means your download was cut short and corrupted as a result. Make sure you 
 In some cases, people don't have access to the launcher's resource central. You can test this out by opening https://beta.freeso.org/LauncherResourceCentral in your browser. If it loads and shows a list, then you're OK. If you can't connect to it, then your network is blocking it.
 
 ## **Optional components do not have the green checkmark**<br />
-Optional components are not supposed to have a green checkmark when installed, so don't look for them.
+Optional components are not supposed to have a green checkmark when installed.
 
 # macOS X
 ## **"FreeSO Launcher" cannot be opened because the develop cannot be verified**<br />
