@@ -11,13 +11,9 @@ To be able to open the launcher, you need to click "More info" and then "Run any
 <img src="https://user-images.githubusercontent.com/35347872/234026408-3aaedef7-c327-4711-8d22-bc628cae5fd4.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234026408-3aaedef7-c327-4711-8d22-bc628cae5fd4.png" width="300" />
 
 ## I can't run the game because the launcher does not detect the components as installed
-## No green check marks in the Installer tab<br />
-This seems to happen to very few people, but it indicates a problem when trying to access your Windows Registry most likely due to some permissions rule or sandboxing. **Please make sure you have whitelisted FreeSO Launcher in your antivirus or disabled it if it is persistent**. After installing everything you should be able to turn your antivirus back on.<br/><br/>
-Alternatively, you could just run FreeSO.exe from the FreeSO installation folder (by default `C:/Program Files/FreeSO/FreeSO.exe`). **Right click it and Run as Administrator**.
-<br/><br/>If this happens to you, I would like to debug it with you. Please [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.<br />
-> **UPDATE:** A way to work around this is to install every component in its default folder. When the file chooser pops up to choose a folder, don’t change or choose anything, just click the "Install here" button for each component.
-
-<img src="https://i.imgur.com/SBECy6a.png" data-canonical-src="https://i.imgur.com/SBECy6a.png" width="600" />
+## No green check marks in the Installer tab after installing
+## "You need FreeSO and The Sims Online installed to launch the game"
+Please make sure you are using at least version 1.9.0, in which this has been addressed.
 <br /><br />
 
 ## **"End of central directory signature not found" when installing a component**<br />
