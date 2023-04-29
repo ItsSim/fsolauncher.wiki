@@ -1,4 +1,4 @@
-Guide dedicated to getting FreeSO or Simitone up and running.
+Guide for Installing FreeSO or Simitone
 
 ## Microsoft Windows
 ### FreeSO Installation
@@ -9,14 +9,12 @@ Guide dedicated to getting FreeSO or Simitone up and running.
 > * FreeSO Client
 > * (Optional) Remesh Package 
 
-Once the launcher has been started, you'll be greeted with green tooltips explaining how to install everything. The steps are as follows:
+After launching, green tooltips will guide you through the installation process. Follow these steps:
 1. Go to the Installer tab.
-2. Click the "Complete Installation" button. This will install every required component in the required order.
->   - If you don't have OpenAL installed, the standalone OpenAL installer will pop up. Click OK to continue.
->   - If you don't have the required version of .NET Framework, the standalone .NET Framework installer will pop up. Click continue and let it install.   
->   - Next, the file explorer will pop up, asking you to select a location to install The Sims Online. You can leave it default, which would be C:/Program Files/The Sims Online.
->   - Once The Sims Online has finished installing, another file explorer will pop up for FreeSO. You can leave it default, which would be C:/Program Files/FreeSO.
-3. A confirmation desktop notification should appear when finished indicating that FreeSO has been installed and is ready to be launched. Click the "Play" button!
+2. Click the "Complete Installation" button.
+>   - A folder picker dialog will open, prompting you to select a base path for the installations.
+3. The Sims Online and FreeSO components will be installed in subfolders of the chosen base path.
+4. A confirmation desktop notification will appear once the installation is complete. Click the "Play" button to launch FreeSO.
 
 ### Simitone Installation
 To install Simitone, head to the Simitone tab in the launcher. 
@@ -42,7 +40,7 @@ Once the launcher has been started, you'll be greeted with green tooltips explai
 
 ### Simitone Installation
 To install Simitone, head to the Simitone tab in the launcher. 
-> You need a copy of The Sims Complete Collection in **~/Documents/The Sims** (**MUST BE THE WINDOWS VERSION OF THE GAME**). If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.
+> You need a copy of The Sims Complete Collection in **~/Documents/The Sims** (**MUST BE THE WINDOWS VERSION OF THE GAME**, you can just copy the folder from your Windows PC). If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.
 1. Click on the "Download & Install" button in the top center of the page. 
 2. When installed, the button will now show "Launch Simitone" instead of "Download & Install". Click the button to launch the game.
 
