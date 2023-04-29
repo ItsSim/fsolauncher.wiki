@@ -1,5 +1,3 @@
-## Versioning
-
 This project uses a custom versioning scheme to differentiate between stable releases and pre-releases (alpha versions). The versioning follows the pattern:
 
 **major.minor.patch-release_type.counter**
