@@ -1,4 +1,4 @@
-The process of adding a new component is quite cumbersome and should be refactored into a much more maintainable structure. The best way to make sure you’re doing it right is to check installers that are already created in the repo and working currently, and base yours off of them.
+The best way to make sure you’re doing it right is to check installers that are already created in the repo and working currently, and base yours off of them.
 
 Here are examples of the steps to add a new installer that install a new example component named "MyComponent", with "MCO" as its internal component code.
 
@@ -23,10 +23,10 @@ class MyComponentInstaller {
   /**
    * Sets up the installer
    *
-   * @param {string} path Final path to install in.
    * @param {FSOLauncher} FSOLauncher
+   * @param {string} path Final path to install in.
    */
-  constructor( path, FSOLauncher ) {
+  constructor( FSOLauncher, path ) {
     this.FSOLauncher = FSOLauncher;
     // The path the user chose (coming from fsolauncher.js).
     this.path = path;
@@ -68,9 +68,10 @@ class MyComponentInstaller {
       await this.step1();
       await this.step2();
       await this.step3();
-      return this.end();
-    } catch( err ) {
-      return await this.error( err );
+      this.end();
+    } catch ( err ) {
+      this.error( err );
+      throw err; // Send it back to the caller.
     }
   }
 
@@ -116,18 +117,6 @@ class MyComponentInstaller {
 
     // Mark the progress item as finished.
     this.FSOLauncher.IPC.stopProgressItem( 'FSOProgressItem' + this.id );
-
-    // Update the installed programs list.
-    this.FSOLauncher.updateInstalledPrograms();
-
-    // Remove the task from the task array. Pass in the component’s name.
-    this.FSOLauncher.removeActiveTask( 'MyComponent' );
-
-    // Reset the native progress.
-    this.FSOLauncher.setProgressBar( -1 );
-
-    // Show a success Modal if it’s not a "Complete Installation", i.e. installing this component individually.
-    if( !this.isFullInstall ) Modal.showInstalled( 'MyComponent' );
   }
 
   /**
@@ -142,64 +131,56 @@ class MyComponentInstaller {
     // Halt the progress manually. It might not have reached 100%.
     this.haltProgress = true;
 
-    // Reset the native progress with error mode.
-    this.FSOLauncher.setProgressBar( 1, { mode: 'error' } );
- 
     // Show a short error message in the progress item.
     this.createProgressItem( 'Failed to install MyComponent.', 100 );
 
     // Mark the progress item as finished (errored out).
-    this.FSOLauncher.IPC.stopProgressItem( 'FSOProgressItem' + this.id );
-
-    // Remove the task from the task array. Pass in the component’s name.
-    this.FSOLauncher.removeActiveTask( 'Simitone' );
-    
-    // Show a Modal telling the user the installation has failed, with the error message.
-    Modal.showFailedInstall( 'MyComponent', err );
-
-    // Return a Promise.reject, so that it throws an error.
-    return Promise.reject( err );    
+    this.FSOLauncher.IPC.stopProgressItem( 'FSOProgressItem' + this.id ); 
   }
 }
 ```
 
 ## 2. Add the component name and code
-In src/fsolauncher/fsolauncher.js, add the Component Name and Code in `getPrettyName()`. The code should be only a single word.
+In src/fsolauncher/constants.js, add the Component Name and Code in `components`. The code should be only a single word.
 
 ```js
-getPrettyName( componentCode ) {
-  switch ( componentCode ) {
-    case 'MCO': // Represents "MyCOmponent".
-      return "My Component";
-      // ... all the other components.
+  components: {
+    'TSO': 'The Sims Online',
+    'FSO': 'FreeSO',
+    'OpenAL': 'OpenAL',
+    'NET': '.NET Framework',
+    'RMS': 'Remesh Package',
+    'Simitone': 'Simitone for Windows',
+    'Mono': 'Mono Runtime',
+    'MacExtras': 'FreeSO MacExtras',
+    'SDL': 'SDL2',
+    'MCO' 'My Component' // <-- The new component
   }
-}
 ```
 ## 3. Add dependencies, if any
-Modify `fireInstallModal()` to add any dependencies (on other components) this component has.
+In the same file, modify `dependency` to add any dependencies (on other components) this component has.
 ```js
-switch ( componentCode ) {
-  case 'MCO': 
-    // For our example, let’s say we require FreeSO to be installed.
-    if ( !this.isInstalled['FSO'] ) missing.push( this.getPrettyName( 'FSO' ) );
-    break;
-}
+  dependency: {
+    'FSO': [ 'TSO', ...( process.platform === 'darwin' ? [ 'Mono', 'SDL' ] : [ 'OpenAL' ] ) ],
+    'RMS': [ 'FSO' ],
+    'MacExtras': [ 'FSO' ],
+    'Simitone': ( process.platform === 'darwin' ) ? [ 'Mono', 'SDL' ] : [],
+    'MCO': [ 'FSO' ] // For our example, let’s say we require FreeSO to be installed.
+  },
 ```
 If the component requires internet to be installed (you could include the binaries in the /bin/ folder, which would make the installation local-only),
-you should add it to the array a bit below the switch, in the same method `fireInstallModal()`.
+you should add it to the `needInternet` array, in the same file.
 ```js 
-if ( [ // Components that require internet access.
-  'TSO',
-  'FSO',
-  'RMS',
-  'Simitone',
-  'Mono',
-  'MacExtras',
-  'SDL',
-  'MCO', // Added MCO (a.k.a. MyComponent) here.
-].indexOf( componentCode ) > -1 && !this.hasInternet ) {
-  return Modal.showNoInternet();
-}
+  needInternet: [
+    'TSO',
+    'FSO',
+    'RMS',
+    'Simitone',
+    'Mono',
+    'MacExtras',
+    'SDL',
+    'MCO'
+  ],
 ```
 
 ## 4. Make the Registry class aware of your component
@@ -234,37 +215,33 @@ static getInstalled() {
 ## 5. Make the installer "installable"
 To make this Installer able to be used, you need to modify the `install()` method in src/fsolauncher/fsolauncher.js.
 
-Add a switch case for the component that returns a Promise, and calls the installer’s `install()` method.
+Add the component's code to the switch in `install()`:
+* `handleSimpleInstall` is for installs that are installed in the FreeSO directory. For example, remeshes that are extracted there. There is no way for the user to customize the installation.
+* `handleStandardInstall` is for installs that ask the user for a directory to install in - this directory is then passed into the installer class.
+* `handleExecutableInstall` is for running `.exe`s present in the `bin` folder. Currently used for OpenAL.
 
 ```js
-case 'MCO': { // Switch case for MCO (a.k.a. MyComponent).
-  // Include our newly created installation class.
-  const MyComponentInstaller = require( './library/installers/mycomponent-installer' );
-
-  // Instantiate our installer.
-  const Installer = new MyComponentInstaller(
-    this.isInstalled.FSO + '/SomeFolderInsideFSO', this
-  );
-
-  // Navigate to the downloads page once this installation starts.
-  this.IPC.changePage( 'downloads' );
-
-  return new Promise( async ( resolve, reject ) => {
-    try {
-      await Installer.install();
-      resolve();
-    } catch ( e ) {
-      reject( e );
-    } finally {
-      // Make sure the native progress bar is reset.
-      setTimeout( () => this.setProgressBar( -1 ), 5000 );
-    }
-  } );
-}
+      switch ( componentCode ) {
+      case 'Mono':
+      case 'MacExtras':
+      case 'SDL':
+      case 'RMS':
+        display = await this.handleSimpleInstall( componentCode, options );
+        break;
+      case 'TSO':
+      case 'FSO':
+      case 'Simitone':
+      case 'MCO': // Since the first parameter of the new installer's constructor is a path, we put it here - it will ask the user for a folder.
+        display = await this.handleStandardInstall( componentCode, options );
+        break;
+      case 'OpenAL':
+      case 'NET':
+        display = await this.handleExecutableInstall( componentCode, options );
+        break;
 ```
 
 ## 6. Add the component to the "Complete Installation" flow
-If the component is required to install FreeSO, add it to the complete installation flow.
+If the component should be required to install FreeSO, add it to the complete installation flow.
 If it’s an optional component (like the RemeshPackage installer), just skip to step 7.
 
 Edit the src/fsolauncher/library/installers/complete-installer.js file to add a new step that installs your new component.
