@@ -40,7 +40,7 @@ On macOS, when trying to open the launcher for the first time, this window might
 
 This is because the launcher is not signed. Signing applications costs developers hundreds of dollars and &ndash; for an open-source project &ndash; it is not viable. However, rest assured that the launcher is safe to run, and the source code is publicly available in this repository to be reviewed if necessary.
 
-To be able to open the launcher, you need to go to your Mac System Preferences > Security & Privacy and click "Open Anyway"
+To be able to open the launcher, you need to first click Cancel in the first window, and then you need to go to your Mac System Preferences > Security & Privacy and click "Open Anyway"
 
 <img src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" width="400" />
 
