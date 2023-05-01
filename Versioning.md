@@ -17,3 +17,6 @@ Using this versioning scheme helps to clearly distinguish between stable release
 The `counter` in this custom versioning scheme plays an essential role in managing "silent updates." These updates are crucial for delivering **minimal impact** updates, enabling incremental deployment, and reducing update fatigue among users. 
 
 Although users would still need to re-download the software to get the updates, the `counter` helps developers release these updates without explicitly prompting users. This ensures that new users and users who are aware of the updates can benefit from the enhancements without disruption, while not overwhelming others with frequent update notifications.
+
+As users need to re-download the updated version manually, they still maintain control over when and how they update their software.
+
