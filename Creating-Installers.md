@@ -32,8 +32,6 @@ class MyComponentInstaller {
     this.path = path;
     // A "unique enough" identifier for this download.
     this.id = Math.floor( Date.now() / 1000 );
-    // Variable that will break the progress loop.
-    this.haltProgress = false;
     // The temporary directory for downloaded files.
     this.tempPath = `${global.appData}temp/myzip-${this.id}.zip`; // Make sure to include the id to avoid possible collisions.
     // Configure the download.
@@ -127,9 +125,6 @@ class MyComponentInstaller {
   error( err ) {
     // Do some cleanup. This is a method of the download() object.
     this.dl.cleanup();
-
-    // Halt the progress manually. It might not have reached 100%.
-    this.haltProgress = true;
 
     // Show a short error message in the progress item.
     this.createProgressItem( 'Failed to install MyComponent.', 100 );
