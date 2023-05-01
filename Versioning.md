@@ -20,3 +20,4 @@ Although users would still need to re-download the software to get the updates, 
 
 As users need to re-download the updated version manually, they still maintain control over when and how they update their software. Changelogs are always posted to the Releases page.
 
+The small changes included in these silent updates would eventually, of course, be available in the next user-prompted version (a version in which x.y.z is incremented).
