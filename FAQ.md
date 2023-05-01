@@ -23,6 +23,15 @@ In some cases, people don't have access to the launcher's resource central. You 
 ## **Optional components do not have the green checkmark**<br />
 Optional components are not supposed to have a green checkmark when installed.
 
+## EPERM: operation not permitted
+Occurs when some other program/process temporarily has exclusive access to a file, and the launcher is also trying to use it.
+
+This can happen, for example, when installing the remesh package while having FreeSO open. Some antivirus can also block access to files while scanning.
+
+Make sure FreeSO is closed whenever you are performing installations.
+
+As a last resort, rebooting your computer will most likely end the process that is keeping hold of the file and solve the problem.
+
 # macOS X
 ## **"FreeSO Launcher" cannot be opened because the develop cannot be verified**<br />
 On macOS, when trying to open the launcher for the first time, this window might appear:
