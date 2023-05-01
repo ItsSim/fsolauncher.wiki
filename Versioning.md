@@ -4,7 +4,7 @@ This project uses a custom versioning scheme to differentiate between stable rel
 
 - `major`, `minor`, and `patch` follow the [Semantic Versioning](https://semver.org/) guidelines.
 - `release_type` is either `prod` for stable releases or `alpha` for pre-release versions.
-- `counter` is a unique, incrementing number for each release within the same version and release type.
+- `counter` is a unique, incrementing number for each release within the same version and release type, primarily used to facilitate "silent updates" without triggering user update notifications (for the user to be able to update they would need to redownload from beta.freeso.org)
 
 For example:
 
@@ -12,3 +12,8 @@ For example:
 - `1.8.14-alpha.5` represents the fifth alpha (pre-release) of version `1.8.14`.
 
 Using this versioning scheme helps to clearly distinguish between stable releases meant for production use and pre-releases meant for development and testing. It also ensures that each release within the same version and release type has a unique identifier.
+
+## Why use a counter?
+The `counter` in this custom versioning scheme plays an essential role in managing "silent updates." These updates are crucial for delivering **minimal impact** updates, enabling incremental deployment, and reducing update fatigue among users. 
+
+Although users would still need to re-download the software to get the updates, the `counter` helps developers release these updates without explicitly prompting users. This ensures that new users and users who are aware of the updates can benefit from the enhancements without disruption, while not overwhelming others with frequent update notifications.
