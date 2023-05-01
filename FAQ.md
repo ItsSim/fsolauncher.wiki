@@ -38,7 +38,7 @@ As a last resort, rebooting your computer will most likely end the process that 
 ## **"FreeSO Launcher" cannot be opened because the develop cannot be verified**<br />
 On macOS, when trying to open the launcher for the first time, this window might appear:
 <div align="center">
-![image](https://user-images.githubusercontent.com/35347872/234024426-64857f5a-558a-4e0a-af86-ca5b6c42ca3e.png)
+<img src="https://user-images.githubusercontent.com/35347872/234024426-64857f5a-558a-4e0a-af86-ca5b6c42ca3e.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" width="250" />
 </div>
 
 This is because the launcher is not signed. Signing applications costs developers hundreds of dollars and &ndash; for an open-source project &ndash; it is not viable. However, rest assured that the launcher is safe to run, and the source code is publicly available in this repository to be reviewed if necessary.
