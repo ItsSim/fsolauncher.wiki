@@ -35,7 +35,7 @@ Make sure FreeSO is closed whenever you are performing installations.
 As a last resort, rebooting your computer will most likely end the process that is keeping hold of the file and solve the problem.
 
 # macOS X
-## **"FreeSO Launcher" cannot be opened because the develop cannot be verified**<br />
+## **"FreeSO Launcher" cannot be opened because the developer cannot be verified**<br />
 On macOS, when trying to open the launcher for the first time, this window might appear:
 <div align="center">
 <img src="https://user-images.githubusercontent.com/35347872/234024426-64857f5a-558a-4e0a-af86-ca5b6c42ca3e.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" width="250" />
