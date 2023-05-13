@@ -1,4 +1,4 @@
-This page is dedicated to ensuring smooth cross-platform code contributions, even if you don't have access to a Mac for testing purposes (which is the case for most people). By using the pull request workflow, you can be confident that the app works as intended across multiple platforms.
+This page is dedicated to ensuring smooth cross-platform code contributions, even if you don't have access to a Mac for testing purposes (which is the case for most people). By using the pull request workflow, you can be somewhat confident that the app works as intended across multiple platforms.
 
 ## Pull Request Workflow for macOS Compatibility
 
