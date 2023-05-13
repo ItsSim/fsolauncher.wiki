@@ -1,4 +1,4 @@
-This page is dedicated to ensuring smooth cross-platform code contributions, even if you don't have access to a Mac for testing purposes (which is the case for most people). By using the pull request workflow, you can be somewhat confident that the app works as intended across multiple platforms.
+This page is dedicated to ensuring smooth cross-platform code contributions, even if you don't have access to a Mac for testing purposes (which is the case for most people). By using the pull request workflow, you can be confident that the app works as intended across multiple platforms.
 
 ## Pull Request Workflow for macOS Compatibility
 
@@ -9,7 +9,7 @@ If you can't test the app on a Mac, the pull request workflow is a practical way
 3. **Make the changes**: Implement your changes in the new branch. As long as your changes do not deal with platform-specific functionality, it is unlikely that they will cause compatibility issues.
 4. **Commit and push**: Commit your changes to the feature branch and push the branch to your forked repository.
 5. **Open a pull request**: Create a pull request from your feature branch to the main repository's development branch. Once created, the pull request workflow will run (via GitHub Actions) and will make sure that your code is buildable, passes the linter, and it at least boots on every supported platform.
-6. **Request a review**: If you are not sure if your changes will work on macOS, ask a team member with access to a Mac to review your pull request and test the app on their machine.
+6. **Request a review**: If you are not sure if your changes will work on macOS, **ask a team member** with access to a Mac to review your pull request and test the app on their machine.
 7. **Incorporate feedback**: If there are any issues or suggestions, incorporate them into your code and update the pull request.
 8. **Merge the changes**: Once the reviewer approves the pull request and confirms the app works as expected on macOS, the changes can be merged into the main repository's development branch.
 
