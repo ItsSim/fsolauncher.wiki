@@ -133,9 +133,28 @@ class MyComponentInstaller {
     this.FSOLauncher.IPC.stopProgressItem( 'FSOProgressItem' + this.id ); 
   }
 }
+
+module.exports = MyComponentInstaller;
 ```
 
-## 2. Add the component name and code
+## 2. Export the installer in src/fsolauncher/lib/installers/index.js
+Use the component's code (short, singe-word, uppercase representation of the component's name) as the key. Use the same code in the next steps.
+```js
+module.exports = {
+  'FSO': require( './fso' ),
+  'RMS': require( './rms' ),
+  'TSO': require( './tso' ),
+  'Simitone': require( './simitone' ),
+  'SDL': require( './sdl' ),
+  'Mono': require( './mono' ),
+  'MacExtras': require( './macextras' ),
+  'OpenAL': require( './executable' ),
+  'NET': require( './executable' ),
+  'MCO': require( './mco' ), // <-- The new component
+};
+```
+
+## 3. Add the component name and code
 In src/fsolauncher/constants.js, add the component's "pretty" name and code in `components`. The code should be only a single word.
 
 ```js
@@ -174,7 +193,7 @@ you should add it to the `needInternet` array, in the same file.
     'Mono',
     'MacExtras',
     'SDL',
-    'MCO'
+    'MCO' // <-- The new component
   ],
 ```
 
