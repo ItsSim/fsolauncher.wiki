@@ -155,7 +155,7 @@ module.exports = {
 ```
 
 ## 3. Add the component name and code
-In src/fsolauncher/constants.js, add the component's "pretty" name and code in `components`. The code should be only a single word.
+In src/fsolauncher/constants.js, add the component's "pretty" name and code in `components`. The code should only be a single word.
 
 ```js
   components: {
