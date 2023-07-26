@@ -23,12 +23,25 @@ const fs = require( 'fs-extra' );
 Declare your global variables that will be used across multiple tests.
 
 ```javascript
+/** @type {import('playwright').Page} */
 let window;
+
+/** @type {import('playwright').ElectronApplication} */
 let electronApp;
+
+/** @type {string} */
 let latestBuild;
+
+/** @type {import('electron-playwright-helpers').ElectronAppInfo} */
 let appInfo;
+
+/** @type {string} */
 let exeDir;
+
+/** @type {string} */
 let appData;
+
+/** @type {string} */
 let installDir;
 ```
 
