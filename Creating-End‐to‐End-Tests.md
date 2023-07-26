@@ -102,7 +102,7 @@ Stub native Electron dialogs:
 ```javascript
 await stubDialog( electronApp, 'showOpenDialog', { filePaths: [ 'C:\\example' ] } );
 ```
-^ Native dialogs always have to be stubbed, because they are blocking and pause the execution of tests. Since we are not real users running the app, we cannot click on the native dialog and it cannot be simulated
+↑ Native dialogs always have to be stubbed, because they are blocking and pause the execution of tests. Since we are not real users running the app, we cannot click on the native dialog and it cannot be simulated.
 
 ## 7. Handling Different Platforms
 You can handle platform-specific code using the `process.platform` variable.
