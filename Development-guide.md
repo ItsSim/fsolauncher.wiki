@@ -13,6 +13,7 @@ Welcome to the guide dedicated to getting ready to contribute to the FreeSO Laun
 10. [Continuous Integration and Delivery](https://github.com/ItsSim/fsolauncher/wiki/Continuous-Integration-and-Delivery)
 11. [Versioning](https://github.com/ItsSim/fsolauncher/wiki/Versioning)
 12. [Ensuring macOS compatibility without access to a Mac device](https://github.com/ItsSim/fsolauncher/wiki/Ensuring-macOS-compatibility-without-access-to-a-Mac-device)
+13. [Creating End-to-End Tests](https://github.com/ItsSim/fsolauncher/wiki/Creating-End%E2%80%90to%E2%80%90End-Tests)
 
 ## Requirements
 * Windows 7+ or macOS 10.10+
