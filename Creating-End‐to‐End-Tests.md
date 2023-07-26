@@ -1,7 +1,7 @@
 This guide will walk you through how to create end-to-end (e2e) tests using the Playwright framework. The examples are based on the existing installer.spec.js test file. Adjust as needed for your tests.
 
 ## 1. Choose a test file
-Test files are created by feature. As of the writing of this doc, there is only one test file: `src/tests/e2e/installer.spec.js`, which covers tests for the installer feature of the launcher.
+Test files are created by feature. As of the writing of this doc, there is only one test file: `src/tests/e2e/installer.spec.js`, which covers tests for the installer feature of the launcher. You can add tests to an existing test file or create a new one.
 
 If there is no test file for the feature you want to test, create it. Make sure the name is descriptive of the feature, and try to keep it short and sweet. The name should follow this format: `<feature-name>.spec.js`
 
