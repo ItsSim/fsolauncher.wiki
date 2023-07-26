@@ -76,7 +76,7 @@ test( 'lowercase description of what is being tested', async () => {
 ```
 
 ## 6. Test Actions
-Use the following actions in your tests to interact with the app. Consult the [Playwright docs](https://playwright.dev/docs/intro) for more ways to interact with the app via tests:
+Use the following actions in your tests to interact with the app. Consult the [Playwright docs](https://playwright.dev/docs/intro) for more ways to interact with the app via tests. These use CSS selectors to identify HTML elements.
 
 Navigation:
 ```javascript
@@ -89,7 +89,7 @@ Validate conditions:
 expect( await window.isVisible( '.modal-error' ) ).toBeFalsy(); // Assert a condition
 ```
 
-Read contents of HTML elements using CSS selectors:
+Read contents of HTML elements:
 ```javascript
 const dl = await window.waitForSelector( '#downloads-page .download' );
 const dlTitle = await ( await dl.$( '.progress-title' ) ).textContent();
@@ -98,7 +98,7 @@ const dlId = await dl.getAttribute( 'id' );
 expect( dlTitle.toLowerCase() ).toContain( 'simitone' );
 ```
 
-Stub native Electron dialogs. :
+Stub native Electron dialogs:
 ```javascript
 await stubDialog( electronApp, 'showOpenDialog', { filePaths: [ 'C:\\example' ] } );
 ```
