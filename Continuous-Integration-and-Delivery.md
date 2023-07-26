@@ -9,8 +9,8 @@ The first workflow, `electron-ci`, is triggered on `push` events to the `main` a
    - Sets up Node.js with the specified version
    - Installs dependencies
    - Runs ESLint for code linting
-   - Checks if the application boots
    - Builds the application for the respective platform
+   - Runs end-to-end tests for the respective platform
    - Calculates the hash of the built artifacts and saves them to separate files
    - Lists the contents of the release directory
    - Uploads the built artifacts as GitHub Actions artifacts
@@ -32,7 +32,7 @@ The second workflow, `electron-ci-pr`, is triggered on `pull_request` events to 
 - Sets up Node.js with the specified version
 - Installs dependencies
 - Runs ESLint for code linting
-- Checks if the application boots
 - Builds the application for the respective platform
+- Runs end-to-end tests for the respective platform
 
 By using these workflows, the project ensures that the application is always built, tested, and ready for release, thus maintaining a high level of code quality and stability.
