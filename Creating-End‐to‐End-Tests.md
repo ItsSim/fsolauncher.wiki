@@ -124,15 +124,22 @@ test.afterEach( async () => {
 } );
 ```
 
-## 9. Handling Errors
-Add try/catch blocks to handle potential errors during execution that **SHOULDN'T** cause test failures. ((Which should be RARE))
+## 9. Changing Test Timeouts
+By default, Playwright establishes a 30-second timeout per test. Sometimes, more or less time may be needed for particular tests.
 
+### Set a timeout for the whole test
+You can set the timeout for a whole test function:
 ```javascript
-try {
-  // Potentially error-prone code
-} catch ( err ) {
-  console.error( 'An error occurred:', err );
-}
+test('some test', async ({ page }) => {
+  // at the beginning of the test, change the timeout
+  test.setTimeout(15 * 60 * 1000); // 15 minutes in milliseconds
+});
+```
+
+### window.waitForSelector timeout
+`window.waitForSelector()`, which waits for an HTML element to be visible, has its own timeout, which is not tied to any of the previous methods. To change the ms timeout for this particular action:
+```javascript
+await window.waitForSelector( `#${dlId}.stopped`, { timeout: 15 * 60 * 1000 } ); // 15 minutes in milliseconds
 ```
 
 ## 10. Try Your Tests on Your Machine
