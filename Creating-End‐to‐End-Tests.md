@@ -98,7 +98,7 @@ You can handle platform-specific code using the `process.platform` variable.
 if ( process.platform === 'win32' ) {
   // Windows-specific code
 } else {
-  // MacOS-specific code
+  // macOS-specific code
 }
 ```
 
