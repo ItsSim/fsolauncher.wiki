@@ -122,7 +122,15 @@ try {
 }
 ```
 
-## 10. Finishing Up
+## 10. Try Your Tests on Your Machine
+Before committing your new tests to the repo, you should try them locally first.
+
+To execute your tests, you can use the npm script included in the package.json file. 
+In the command line, navigate to the root directory of the project and enter the command `npm run test`. 
+
+This script should execute the test suite, providing you with instant feedback about the performance and stability of each test.
+
+## Finishing Up
 Remember to save your test file with a `.spec.js` extension, and place it in the `src/tests/e2e folder`. Playwright's test runner will automatically recognize and run these test files.
 
 Keep adding more tests to your file to cover all the various features and functionalities of the launcher. This way, you'll ensure that everything works as expected and any breaking changes are quickly identified before a release is sent out to end users.
