@@ -1,7 +1,7 @@
 This guide will walk you through how to create end-to-end (e2e) tests using the Playwright framework. The examples are based on the existing installer.spec.js test file. Adjust as needed for your tests.
 
 ## 1. Choose a test file
-Test files are created by feature. As of the writing of this doc, there is only one test file: `src/tests/e2e/installer.spec.js`, which covers tests for the installer feature of the launcher. You can add tests to an existing test file or create a new one.
+Test files are created by feature. You can add tests to an existing test file or create a new one.
 
 If there is no test file for the feature you want to test, create it. Make sure the name is descriptive of the feature, and try to keep it short and sweet. The name should follow this format: `<feature-name>.spec.js`
 
@@ -154,3 +154,12 @@ This script should execute the test suite, providing you with instant feedback a
 Remember to save your test file with a `.spec.js` extension, and place it in the `src/tests/e2e` folder. Playwright's test runner will automatically recognize and run these test files.
 
 Keep adding more tests to your file to cover all the various features and functionalities of the launcher. This way, you'll ensure that everything works as expected and any breaking changes are quickly identified before a release is sent out to end users.
+
+### Recommended Visual Studio Code extension
+
+> Name: Playwright Test for VSCode<br />
+  Id: ms-playwright.playwright<br />
+  Description: Run Playwright Test tests in Visual Studio Code.<br />
+  Version: 1.0.15<br />
+  Publisher: Microsoft<br />
+  VS Marketplace Link: https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright<br />
