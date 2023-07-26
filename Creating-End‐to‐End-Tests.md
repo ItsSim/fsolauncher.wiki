@@ -57,7 +57,7 @@ test.afterEach( async () => {
 Write your tests within a `test()` function call. Define a test name and an asynchronous function that contains the test code.
 
 ```javascript
-test( 'My Test', async () => {
+test( 'lowercase description of what is being tested', async () => {
   // Add test logic here
 } );
 ```
