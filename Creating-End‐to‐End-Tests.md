@@ -75,7 +75,7 @@ test( 'lowercase description of what is being tested', async () => {
 } );
 ```
 
-Remember to put your tests inside a `test.describe( 'test suite name', () => { // ... } );` block. This should encompass all your tests, global variables, and pre-hooks and post-hooks related to that test suite/group.
+Remember to put your tests inside a `test.describe( 'test suite name', () => { // ... } );` block. This should encompass all your tests, global variables, pre-hooks and post-hooks related to that test suite/group.
 
 ## 6. Test Actions
 Use the following actions in your tests to interact with the app. Consult the [Playwright docs](https://playwright.dev/docs/intro) for more ways to interact with the app via tests. These use CSS selectors to identify HTML elements.
