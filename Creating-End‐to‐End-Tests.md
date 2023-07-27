@@ -49,21 +49,21 @@ let installDir;
 The `beforeAll` hook runs once before all tests. Here you can initialize global setup operations.
 ```javascript
 test.beforeAll( () => {
-  // Add setup logic here
+  // Add setup logic here - check out existing tests and use their setup logic as a base
 } );
 ```
 
 The `beforeEach` hook runs before each test. It's typically used to set up test conditions and initialize variables.
 ```javascript
 test.beforeEach( async () => {
-  // Add setup logic here
+  // Add setup logic here - check out existing tests and use their setup logic as a base
 } );
 ```
 
 The `afterEach` hook is used for cleanup operations that need to be executed after each test.
 ```javascript
 test.afterEach( async () => {
-  // Add cleanup logic here
+  // Add cleanup logic here - check out existing tests and use their cleanup logic as a base
 } );
 ```
 ## 5. Write Tests
@@ -74,6 +74,8 @@ test( 'lowercase description of what is being tested', async () => {
   // Add test logic here
 } );
 ```
+
+Remember to put your tests inside a `test.describe( 'test suite name', () => { // ... } );` block. This should encompass all your tests, global variables, and pre-hooks and post-hooks related to that test suite/group.
 
 ## 6. Test Actions
 Use the following actions in your tests to interact with the app. Consult the [Playwright docs](https://playwright.dev/docs/intro) for more ways to interact with the app via tests. These use CSS selectors to identify HTML elements.
@@ -86,14 +88,13 @@ await window.waitForSelector( '#full-install-button' ); // Wait for an element t
 
 Validate conditions:
 ```javascript
-expect( await window.isVisible( '.modal-error' ) ).toBeFalsy(); // Assert a condition
+expect( await window.locator( '.modal-error' ) ).toBeFalsy(); // Assert a condition
 ```
 
 Read contents of HTML elements:
 ```javascript
-const dl = await window.waitForSelector( '#downloads-page .download' );
-const dlTitle = await ( await dl.$( '.progress-title' ) ).textContent();
-const dlId = await dl.getAttribute( 'id' );
+const dlTitle = await window.locator( '#downloads-page .download .progress-title' ).textContent();
+const dlId = await window.locator( '#downloads-page .download' ).getAttribute( 'id' );
 
 expect( dlTitle.toLowerCase() ).toContain( 'simitone' );
 ```
@@ -103,6 +104,17 @@ Stub native Electron dialogs:
 await stubDialog( electronApp, 'showOpenDialog', { filePaths: [ 'C:\\example' ] } );
 ```
 ↑ Native dialogs always have to be stubbed, because they are blocking and pause the execution of tests. Since we are not real users running the app, we cannot click on the native dialog and it cannot be simulated.
+
+Fill in form fields:
+
+Text fields (inputs, textareas, contenteditables)
+```javascript
+await window.locator( 'input' ).fill( 'value' );
+```
+Dropdowns (select options)
+```javascript
+await window.locator( '[option-id="Launcher.Theme"]' ).selectOption( 'indigo' );
+```
 
 ## 7. Handling Different Platforms
 You can handle platform-specific code using the `process.platform` variable.
@@ -137,9 +149,9 @@ test('some test', async ({ page }) => {
 ```
 
 ### window.waitForSelector timeout
-`window.waitForSelector()`, which waits for an HTML element to be visible, has its own timeout, which is not tied to any of the previous methods. To change the ms timeout for this particular action:
+`window.locator().waitFor()`, which waits for an HTML element to be visible, has its own timeout, which is not tied to any of the previous methods. To change the ms timeout for this particular action:
 ```javascript
-await window.waitForSelector( `#${dlId}.stopped`, { timeout: 15 * 60 * 1000 } ); // 15 minutes in milliseconds
+await window.locator( `#${dlId}.stopped` ).waitFor( { timeout: 15 * 60 * 1000 } ); // 15 minutes in milliseconds
 ```
 
 ## 10. Try Your Tests on Your Machine
