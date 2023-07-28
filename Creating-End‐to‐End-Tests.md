@@ -82,8 +82,8 @@ Use the following actions in your tests to interact with the app. Consult the [P
 
 Navigation:
 ```javascript
-await window.click( '[page-trigger="installer"]' ); // Click a button or link
-await window.waitForSelector( '#full-install-button' ); // Wait for an element to be visible
+await window.locator( '[page-trigger="installer"]' ).click(); // Click a button or link
+await window.locator( '#full-install-button' ).waitFor(); // Wait for an element to be visible
 ```
 
 Validate conditions:
