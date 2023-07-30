@@ -12,15 +12,12 @@ To be able to open the launcher, you need to click "More info" and then "Run any
 <img src="https://user-images.githubusercontent.com/35347872/234026408-3aaedef7-c327-4711-8d22-bc628cae5fd4.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234026408-3aaedef7-c327-4711-8d22-bc628cae5fd4.png" width="300" />
 </div>
 
-## I can't run the game because the launcher does not detect the components as installed
-## No green check marks in the Installer tab after installing
-## "You need FreeSO and The Sims Online installed to launch the game"
+## I can't run the game because the launcher does not detect the components as installed<br/>No green check marks in the Installer tab after installing<br />"You need FreeSO and The Sims Online installed to launch the game"
 Please make sure you are using at least version 1.9.0, in which this has been addressed.
 <br /><br />
 
 ## **"End of central directory signature not found" when installing a component**<br />
-This means your download was cut short and corrupted as a result. Make sure you do not have any software that may be blocking downloads (some antiviruses and firewalls do this). If it's due to our servers, it should resolve itself if you try to download the component for a second or third time.<br /><br />
-In some cases, people don't have access to the launcher's resource central. You can test this out by opening https://beta.freeso.org/LauncherResourceCentral in your browser. If it loads and shows a list, then you're OK. If you can't connect to it, then your network is blocking it.
+Please update to version 1.9.1 which addresses this issue. If you already have version 1.9.1 and are encountering this issue, then reinstall the launcher from https://beta.freeso.org, as it was released as a silent patch only for new downloads.
 
 ## **Optional components do not have the green checkmark**<br />
 Optional components are not supposed to have a green checkmark when installed.
