@@ -5,7 +5,7 @@ This wiki is the main source of documentation for users and developers working w
 ## Quick Navigation
 |  Using FreeSO Launcher |  Development Guide |
 | ------------ | ------------ |
-| Learn how to install and configure the latest version of the FreeSO Launcher.  |  Set up the development environment and learn how to run and debug the launcher.  |
+| Learn how to install and configure the latest version of the FreeSO Launcher.  |  Set up the development environment and learn how to run, debug the launcher, and submit changes to the repository.  |
 |  [Learn more](https://github.com/ItsSim/fsolauncher/wiki/Using-FreeSO-Launcher "Using FreeSO Launcher") |  [Learn more](https://github.com/ItsSim/fsolauncher/wiki/Development-guide "Development Guide") |
 
 ## Support
