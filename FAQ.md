@@ -31,7 +31,7 @@ Make sure FreeSO is closed whenever you are performing installations.
 
 As a last resort, rebooting your computer will most likely end the process that is keeping hold of the file and solve the problem.
 
-# macOS X
+# macOS
 ## **"FreeSO Launcher" cannot be opened because the developer cannot be verified**<br />
 On macOS, when trying to open the launcher for the first time, this window might appear:
 <div align="center">
@@ -44,6 +44,11 @@ To be able to open the launcher, you need to first click Cancel in the first win
 <div align="center">
 <img src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" width="400" />
 </div>
+
+## **Can I use Simitone on Mac?**
+Yes. For Simitone to work on Mac via the launcher, you need two things:
+- A copy of The Sims Complete Collection in ~/Library/Application Support/FreeSO Launcher/GameComponents/The Sims. You can copy your folder from a Windows installation and put it there.
+- Simitone itself. You can download it from the launcher.
 
 ## **The Mono install is taking a long time. Is it stuck?**<br/>
 Mono will take a few minutes to install depending on your computer. It is normal and should be left to finish.
