@@ -45,6 +45,9 @@ To be able to open the launcher, you need to first click Cancel in the first win
 <img src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" data-canonical-src="https://user-images.githubusercontent.com/35347872/234024785-5c5dd333-dfc0-4c5d-9d3a-3c2bde1cab13.png" width="400" />
 </div>
 
+
+Apple's official guide: https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac
+
 ## **Can I use Simitone on Mac?**
 Yes. For Simitone to work on Mac via the launcher, you need two things:
 - A copy of The Sims Complete Collection in ~/Library/Application Support/FreeSO Launcher/GameComponents/The Sims. You can copy your folder from a Windows installation and put it there.
