@@ -17,5 +17,5 @@ Welcome to the guide dedicated to getting ready to contribute to the FreeSO Laun
 
 ## Requirements
 * Windows 7+ or macOS 10.10+
-* Node.js LTS 12.14+
+* Latest Node.js LTS
 * Visual Studio Code
