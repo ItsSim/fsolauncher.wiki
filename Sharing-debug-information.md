@@ -25,6 +25,8 @@ Retrieve the log file (file ending in .log) from the following directory:
 * Windows: `C:\Program Files (x86)\FreeSO Launcher\logs`
 * macOS: `~/Library/Application Support/FreeSO Launcher/logs`
 
+The directory should contain a file named `session-<number>.log`.
+
 Share this file for review. The file may contain system usernames, so make sure you remove them before sharing if you wish.
 
 
