@@ -6,6 +6,7 @@ Welcome to the guide dedicated to getting FreeSO Launcher up and running and how
 3. [Using the launcher to install FreeSO and Simitone](/ItsSim/fsolauncher/wiki/Using-the-launcher-to-install-FreeSO-and-Simitone)
 4. [Uninstalling the launcher and/or installed software](/ItsSim/fsolauncher/wiki/Uninstalling-the-launcher-and-or-installed-software)
 5. [FAQ](/ItsSim/fsolauncher/wiki/FAQ)
+6. [Sharing debug information](/ItsSim/fsolauncher/wiki/Sharing-debug-information)
 
 ## Minimum Requirements
 Before you can run FreeSO Launcher, you must make sure you meet these minimum requirements:
