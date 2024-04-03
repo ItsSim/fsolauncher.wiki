@@ -69,5 +69,6 @@ No. TTS only works in the Windows version of the game.
 Yes, FreeSO works without major issues on M1. If you seem to have problems on new Apple hardware, make sure to [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
 
 # Linux (Debian-based distros)
-## **What launcher version supports Linux?**
+## **What launcher version supports Linux?**<br/>
+
 Linux support (for Debian distros) was added in version 1.12.x. You can find the latest releases [here](https://github.com/ItsSim/fsolauncher/releases).
