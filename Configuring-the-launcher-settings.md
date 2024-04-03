@@ -16,7 +16,7 @@ The launcher contains a few settings to customize FreeSO and the launcher itself
 * Simitone settings
   * Anti-Aliasing: Enables AA in Simitone.
 
-## Mac OS X
+## macOS and Debian-based Linux distros
 * Launcher-related settings
   * Launch FreeSO on Startup/Shortcut Mode: When enabled, the launcher will run FreeSO on startup. (Default: Disabled)
   * Launcher Theme: Choose a style for your launcher. (Default: Open Beta)
