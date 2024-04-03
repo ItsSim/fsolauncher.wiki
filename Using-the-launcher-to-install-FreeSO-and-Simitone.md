@@ -43,6 +43,7 @@ To install Simitone, head to the Simitone tab in the launcher.
 > For macOS, you need a copy of The Sims Complete Collection in either:
 > - **~/Documents/The Sims**
 > - **~/Library/Application Support/FreeSO Launcher/GameComponents/The Sims**
+
 > For Linux, you need a copy of The Sims Complete Collection in either:
 > - **~/Documents/The Sims**
 > - **~/.fsolauncher/GameComponents/The Sims** 
