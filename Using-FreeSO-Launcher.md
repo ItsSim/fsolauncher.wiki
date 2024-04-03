@@ -17,7 +17,7 @@ Before you can run FreeSO Launcher, you must make sure you meet these minimum re
 
 ## Unsupported?
 If for whatever reason you cannot run the launcher, please check out these alternative ways of installing FreeSO:
-* [Installing FreeSO on Mac](http://forum.freeso.org/threads/freeso-on-mac.6177/) (manually)
+* [Installing FreeSO on Mac](http://forum.freeso.org/threads/freeso-on-mac.6177/) (manually) - The same steps apply for Linux.
 * Installing FreeSO on Windows (manually): See below.
 
 ## Installing FreeSO on Windows (manually)
