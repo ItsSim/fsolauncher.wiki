@@ -9,7 +9,7 @@
 3. Drag _FreeSO Launcher.app_ to your _Applications_ folder.
 4. Open the launcher from your Launchpad. A "developer cannot be verified" error may appear - follow the instructions here: https://github.com/ItsSim/fsolauncher/wiki/FAQ#freeso-launcher-cannot-be-opened-because-the-developer-cannot-be-verified
 
-## Linux
+## Debian-based Linux distros
 1. Download the .deb package from https://github.com/ItsSim/fsolauncher/releases/latest
 2. Open the .deb with Software Installer (Ubuntu).
 3. Click Install. The launcher application icon appears with all your other software.
