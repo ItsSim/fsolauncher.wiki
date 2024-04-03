@@ -22,7 +22,7 @@ To install Simitone, head to the Simitone tab in the launcher.
 1. Click on the "Download & Install" button in the top center of the page. 
 2. When installed, the button will now show "Launch Simitone" instead of "Download & Install". Click the button to launch the game.
 
-## Mac OS X
+## macOS and Debian-based Linux distros
 ### FreeSO Installation
 > #### Components
 > * Mono
@@ -30,7 +30,7 @@ To install Simitone, head to the Simitone tab in the launcher.
 > * The Sims Online client
 > * FreeSO Client
 > * (Optional) Remesh Package 
-> * (Optional) FreeSO MacExtras redownload
+> * (Optional) FreeSO MacExtras re-download
 
 Once the launcher has been started, you'll be greeted with green tooltips explaining how to install everything. The steps are as follows:
 1. Go to the Installer tab.
@@ -42,7 +42,10 @@ Once the launcher has been started, you'll be greeted with green tooltips explai
 To install Simitone, head to the Simitone tab in the launcher. 
 > For macOS, you need a copy of The Sims Complete Collection in either:
 > - **~/Documents/The Sims**
-> - **~/Library/Application Support/FreeSO Launcher/GameComponents/The Sims** 
+> - **~/Library/Application Support/FreeSO Launcher/GameComponents/The Sims**
+> For Linux, you need a copy of The Sims Complete Collection in either:
+> - **~/Documents/The Sims**
+> - **~/.fsolauncher/GameComponents/The Sims** 
 
 **MUST BE THE WINDOWS VERSION OF THE GAME**. You can just copy the folder from your Windows PC. If you don't have The Sims Complete Collection installed, the launcher will show a message in the Simitone tab indicating that it is missing.
 
@@ -80,7 +83,7 @@ The launcher keeps track of the Simitone version installed and checks for new re
 ![Simitone update button](https://i.imgur.com/rWigwqf.png)
 
 * **Reinstalling the FreeSO Mac extras**<br />
-If a macOS update breaks FreeSO, you will most likely need to redownload the Mac extras. The Mac extras are files that are added onto your FreeSO installation to add compatibility with the macOS X operating system. If you are having problems after updating your Mac, try reinstalling the FreeSO Mac extras.
+If a macOS update breaks FreeSO, you will most likely need to redownload the Mac extras. The Mac extras are files that are added onto your FreeSO installation to add compatibility with the macOS operating system. If you are having problems after updating your Mac, try reinstalling the FreeSO Mac extras.
 
 * **Running Simitone without The Sims registry entries on Microsoft Windows**<br />
 Although the launcher does check for The Sims Complete Collection registry entries and displays a big red error message when not found, the launcher will still let you launch Simitone once downloaded and installed.
