@@ -48,9 +48,9 @@ To be able to open the launcher, you need to first click Cancel in the first win
 
 Apple's official guide: https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unidentified-developer-mh40616/mac
 
-## **Can I use Simitone on Mac?**
-Yes. For Simitone to work on Mac via the launcher, you need two things:
-- A copy of The Sims Complete Collection in ~/Library/Application Support/FreeSO Launcher/GameComponents/The Sims. You can copy your folder from a Windows installation and put it there.
+## **Can I use Simitone on Mac or Linux?**
+Yes. For Simitone to work on Mac or Linux via the launcher, you need two things:
+- A copy of The Sims Complete Collection in ~/Library/Application Support/FreeSO Launcher/GameComponents/The Sims (macOS) or ~/f/GameComponents/. You can copy your folder from a Windows installation and put it there.
 - Simitone itself. You can download it from the launcher.
 
 ## **The Mono install is taking a long time. Is it stuck?**<br/>
@@ -59,5 +59,15 @@ Mono will take a few minutes to install depending on your computer. It is normal
 ## **I have to force-close FreeSO when I close the game from the traffic light controls**<br/>
 This is a known issue and shouldn't bring any problems. Just force-close the game. A way to avoid this is to exit from the game itself instead of the traffic light controls.
 
+## **Does Discord Rich Presence work with the Mac version?**
+Yes. If your Discord isn't currently showing the game's Rich Presence, please try re-downloading the Mac extras from the Installer tab.
+
+## **Does TTS (Text-to-speech) work on Mac?**
+No. TTS only works in the Windows version of the game.
+
 ## **Does FreeSO work on the new Apple M1 systems?**<br/>
 Yes, FreeSO works without major issues on M1. If you seem to have problems on new Apple hardware, make sure to [submit a GitHub issue](https://github.com/ItsSim/fsolauncher/issues) so we can look into it.
+
+# Linux (Debian-based distros)
+## **What launcher version supports Linux?**
+Linux support (for Debian distros) was added in version 1.12.x. You can find the latest releases [here](https://github.com/ItsSim/fsolauncher/releases).
