@@ -24,7 +24,7 @@ OpenAL can be uninstalled from the Windows Settings app.
 ### Uninstalling .NET Framework
 .NET Framework can be uninstalled from the Windows Settings app. (Although not recommended)
 
-## Mac OS X
+## macOS
 On Mac, to uninstall the launcher you must:
 * Delete the FreeSO Launcher.app by moving it to the trash.
 * Delete the ~/Library/Application Support/FreeSO Launcher folder.<br />
