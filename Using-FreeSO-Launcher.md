@@ -30,5 +30,5 @@ To install FreeSO on Windows without using the launcher because your PC is unsup
     * Once extracted, you must run The Sims Online setup `Setup.exe`
     * Wait for the installation to finish (look at the progress bar), then close the installer.
 4. **FreeSO Client**, which can be downloaded from [here](https://github.com/riperiperi/FreeSO/releases).
-    * Once you’ve downloaded the client files, extract them somewhere and run the `FreeSO.exe` executable by right clicking it and `Run as Administrator`.
+    * Once you’ve downloaded the client files, extract them somewhere (preferably C:\Program Files\FreeSO) and run the `FreeSO.exe` executable by right clicking it and `Run as Administrator`.
 
